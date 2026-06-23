@@ -1,0 +1,2035 @@
+{
+    "id": 5,
+    "codigo_sku": "MOT-002",
+    "codigo_barras": "MOT-002-YAMAHA-150",
+    "nombre": "YAMAHA MT 15",
+    "slug": "yamaha-mt-15",
+    "descripcion_corta": "Moto Yamaha MT-15",
+    "descripcion_detallada": "YAMAHA MT 15",
+    "categoria_id": 1,
+    "marca_id": 1,
+    "porcentaje_igv": "18.00",
+    "unidad_medida": "unidad",
+    "stock_minimo_alerta": 1,
+    "es_vehiculo": 1,
+    "maneja_lote": 1,
+    "imagen_principal": "yamaha-mt-15.png",
+    "esta_activo": 1,
+    "created_by": null,
+    "updated_by": null,
+    "deleted_by": null,
+    "created_at": "2026-05-24T22:15:23.000000Z",
+    "updated_at": "2026-05-24T22:15:23.000000Z",
+    "deleted_at": null,
+    "especificaciones": [
+        {
+            "id": 2,
+            "producto_id": 5,
+            "tipo_vehiculo": "Pistera",
+            "cilindraje": "155 cc",
+            "ciclo_motor": "4 Tiempos (4T)",
+            "tipo_motor": "Monocilíndrico",
+            "nro_valvulas": "4",
+            "potencia_maxima": "19.0 HP @ 10000 RPM",
+            "torque_maximo": "14.7 Nm @ 8500 RPM",
+            "alimentacion": "Inyección Electrónica (EFI)",
+            "sistema_refrigeracion": "Líquida",
+            "sistema_encendido": "Eléctrico",
+            "tipo_transmision": "Mecánica",
+            "transmision_detalle": "6 velocidades con sistema VVA (Válvulas Variables)",
+            "transmision_final": "Cadena",
+            "tipo_traccion": "2WD (4x2)",
+            "tipo_clutch": "Anti-rebote",
+            "tipo_chasis": "Cuna de acero",
+            "suspension_delantera": "Horquilla Invertida",
+            "suspension_trasera": "Monoamortiguador",
+            "freno_delantero_tipo": "Disco Hidráulico",
+            "freno_trasero_tipo": "Disco Hidráulico",
+            "tecnologia_frenado": "ABS Single Channel",
+            "medida_neumatico_delantero": "100/80-17",
+            "medida_neumatico_trasero": "140/70-17",
+            "tipo_rin": "Aleación",
+            "peso_seco_kg": "139.00",
+            "capacidad_tanque_galones": "2.6 galones",
+            "capacidad_carga_kg": "130 kg",
+            "dimensiones_largo_ancho_alto": "2020mm x 800mm x 1070mm",
+            "distancia_suelo_mm": "170mm",
+            "anio_fabricacion_modelo": "2026",
+            "norma_emisiones": "Euro 5",
+            "posicion_manejo": "Agresiva",
+            "tipo_iluminacion": "LED",
+            "tipo_tablero": "Pantalla TFT / LCD",
+            "extras_equipamiento": "Conectividad Bluetooth Y-Connect, Luces de posición LED diurnas",
+            "material_construccion": "Aluminio, acero Deltabox y polímeros de alta resistencia",
+            "nro_parte_fabricante": "MT15-YAM-2026",
+            "modelos_compatibles": "Comparte componentes de motor con la Yamaha R15 V4",
+            "origen_pais": "India / Japón",
+            "created_by": null,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-24T22:15:23.000000Z",
+            "updated_at": "2026-05-24T22:15:23.000000Z",
+            "deleted_at": null
+        }
+    ],
+    "stock_general": 20,
+    "total_ingresado": 20,
+    "cantidad_vehiculos": 20,
+    "cantidad_repuestos_total": 0,
+    "cantidad_lotes": 2,
+    "stocks_otras_sucursales": [
+        {
+            "sucursal_nombre": "CJ MOTOS - CASA CENTRAL",
+            "stock": 20
+        }
+    ],
+    "sucursal_actual_id": null,
+    "puede_ver_todo": true,
+    "stock_en_sucursal_actual": 20,
+    "sucursal_actual_nombre": "Todas las sucursales",
+    "precio_compra_actual": 9500,
+    "precio_venta_actual": 15000,
+    "margen_ganancia": 5500,
+    "margen_porcentaje": 57.89,
+    "precio_compra_formateado": "S/ 9,500.00",
+    "precio_venta_formateado": "S/ 15,000.00",
+    "marca": {
+        "id": 1,
+        "nombre": "Yamaha",
+        "descripcion": "Yamaha de todo tipo",
+        "esta_activo": 1,
+        "logo": "yamaha.png",
+        "created_by": null,
+        "updated_by": null,
+        "deleted_by": null,
+        "created_at": "2026-05-24T22:15:23.000000Z",
+        "updated_at": "2026-05-24T22:15:23.000000Z",
+        "deleted_at": null
+    },
+    "categoria": {
+        "id": 1,
+        "nombre": "Motos",
+        "descripcion": "Motocicletas de todo tipo",
+        "esta_activo": true,
+        "created_by": null,
+        "updated_by": null,
+        "deleted_by": null,
+        "created_at": "2026-05-24T22:15:22.000000Z",
+        "updated_at": "2026-05-24T22:15:22.000000Z",
+        "deleted_at": null
+    },
+    "creado_por": null,
+    "actualizado_por": null,
+    "unidades_fisicas": [
+        {
+            "id": 21,
+            "producto_id": 5,
+            "lote_id": 3,
+            "ubicacion_id": 2,
+            "nro_serie_chasis": "93YMT15XX8M500112",
+            "nro_motor": "G3L2E-014523",
+            "color_nombre": "Gris Mate",
+            "anio_fabricacion": null,
+            "ano_modelo": null,
+            "estado_stock": "disponible",
+            "created_by": 1,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-24T22:15:23.000000Z",
+            "updated_at": "2026-05-24T22:15:23.000000Z",
+            "deleted_at": null,
+            "ubicacion": {
+                "id": 2,
+                "sucursal_id": 1,
+                "codigo_barras": "01-A1-02",
+                "pasillo": "A",
+                "rack": "A1",
+                "nivel": 2,
+                "estado": "LIBRE",
+                "tipo_almacenamiento": "VIN",
+                "capacidad_volumetrica": 2,
+                "created_by": null,
+                "updated_by": null,
+                "deleted_by": null,
+                "created_at": "2026-05-24T22:15:23.000000Z",
+                "updated_at": "2026-05-24T22:15:23.000000Z",
+                "deleted_at": null,
+                "sucursal": {
+                    "id": 1,
+                    "nombre": "CJ MOTOS - CASA CENTRAL"
+                }
+            }
+        },
+        {
+            "id": 22,
+            "producto_id": 5,
+            "lote_id": 3,
+            "ubicacion_id": 3,
+            "nro_serie_chasis": "93YMT15XX8M500113",
+            "nro_motor": "G3L2E-014524",
+            "color_nombre": "Cian Cyber",
+            "anio_fabricacion": null,
+            "ano_modelo": null,
+            "estado_stock": "disponible",
+            "created_by": 1,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-24T22:15:23.000000Z",
+            "updated_at": "2026-05-24T22:15:23.000000Z",
+            "deleted_at": null,
+            "ubicacion": {
+                "id": 3,
+                "sucursal_id": 1,
+                "codigo_barras": "01-A1-03",
+                "pasillo": "A",
+                "rack": "A1",
+                "nivel": 3,
+                "estado": "LIBRE",
+                "tipo_almacenamiento": "VIN",
+                "capacidad_volumetrica": 2,
+                "created_by": null,
+                "updated_by": null,
+                "deleted_by": null,
+                "created_at": "2026-05-24T22:15:23.000000Z",
+                "updated_at": "2026-05-24T22:15:23.000000Z",
+                "deleted_at": null,
+                "sucursal": {
+                    "id": 1,
+                    "nombre": "CJ MOTOS - CASA CENTRAL"
+                }
+            }
+        },
+        {
+            "id": 23,
+            "producto_id": 5,
+            "lote_id": 3,
+            "ubicacion_id": 4,
+            "nro_serie_chasis": "93YMT15XX8M500114",
+            "nro_motor": "G3L2E-014525",
+            "color_nombre": "Negro",
+            "anio_fabricacion": null,
+            "ano_modelo": null,
+            "estado_stock": "disponible",
+            "created_by": 1,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-24T22:15:23.000000Z",
+            "updated_at": "2026-05-24T22:15:23.000000Z",
+            "deleted_at": null,
+            "ubicacion": {
+                "id": 4,
+                "sucursal_id": 1,
+                "codigo_barras": "01-A1-04",
+                "pasillo": "A",
+                "rack": "A1",
+                "nivel": 4,
+                "estado": "LIBRE",
+                "tipo_almacenamiento": "VIN",
+                "capacidad_volumetrica": 2,
+                "created_by": null,
+                "updated_by": null,
+                "deleted_by": null,
+                "created_at": "2026-05-24T22:15:23.000000Z",
+                "updated_at": "2026-05-24T22:15:23.000000Z",
+                "deleted_at": null,
+                "sucursal": {
+                    "id": 1,
+                    "nombre": "CJ MOTOS - CASA CENTRAL"
+                }
+            }
+        },
+        {
+            "id": 24,
+            "producto_id": 5,
+            "lote_id": 3,
+            "ubicacion_id": 5,
+            "nro_serie_chasis": "93YMT15XX8M500115",
+            "nro_motor": "G3L2E-014526",
+            "color_nombre": "Azul Racing",
+            "anio_fabricacion": null,
+            "ano_modelo": null,
+            "estado_stock": "disponible",
+            "created_by": 1,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-24T22:15:23.000000Z",
+            "updated_at": "2026-05-24T22:15:23.000000Z",
+            "deleted_at": null,
+            "ubicacion": {
+                "id": 5,
+                "sucursal_id": 1,
+                "codigo_barras": "01-A2-01",
+                "pasillo": "A",
+                "rack": "A2",
+                "nivel": 1,
+                "estado": "LIBRE",
+                "tipo_almacenamiento": "VIN",
+                "capacidad_volumetrica": 2,
+                "created_by": null,
+                "updated_by": null,
+                "deleted_by": null,
+                "created_at": "2026-05-24T22:15:23.000000Z",
+                "updated_at": "2026-05-24T22:15:23.000000Z",
+                "deleted_at": null,
+                "sucursal": {
+                    "id": 1,
+                    "nombre": "CJ MOTOS - CASA CENTRAL"
+                }
+            }
+        },
+        {
+            "id": 25,
+            "producto_id": 5,
+            "lote_id": 3,
+            "ubicacion_id": 1,
+            "nro_serie_chasis": "93YMT15XX8M500116",
+            "nro_motor": "G3L2E-014527",
+            "color_nombre": "Gris Mate",
+            "anio_fabricacion": null,
+            "ano_modelo": null,
+            "estado_stock": "disponible",
+            "created_by": 1,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-24T22:15:23.000000Z",
+            "updated_at": "2026-05-24T22:15:23.000000Z",
+            "deleted_at": null,
+            "ubicacion": {
+                "id": 1,
+                "sucursal_id": 1,
+                "codigo_barras": "01-A1-01",
+                "pasillo": "A",
+                "rack": "A1",
+                "nivel": 1,
+                "estado": "LIBRE",
+                "tipo_almacenamiento": "VIN",
+                "capacidad_volumetrica": 2,
+                "created_by": null,
+                "updated_by": null,
+                "deleted_by": null,
+                "created_at": "2026-05-24T22:15:23.000000Z",
+                "updated_at": "2026-05-24T22:15:23.000000Z",
+                "deleted_at": null,
+                "sucursal": {
+                    "id": 1,
+                    "nombre": "CJ MOTOS - CASA CENTRAL"
+                }
+            }
+        },
+        {
+            "id": 26,
+            "producto_id": 5,
+            "lote_id": 3,
+            "ubicacion_id": 2,
+            "nro_serie_chasis": "93YMT15XX8M500117",
+            "nro_motor": "G3L2E-014528",
+            "color_nombre": "Cian Cyber",
+            "anio_fabricacion": null,
+            "ano_modelo": null,
+            "estado_stock": "disponible",
+            "created_by": 1,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-24T22:15:23.000000Z",
+            "updated_at": "2026-05-24T22:15:23.000000Z",
+            "deleted_at": null,
+            "ubicacion": {
+                "id": 2,
+                "sucursal_id": 1,
+                "codigo_barras": "01-A1-02",
+                "pasillo": "A",
+                "rack": "A1",
+                "nivel": 2,
+                "estado": "LIBRE",
+                "tipo_almacenamiento": "VIN",
+                "capacidad_volumetrica": 2,
+                "created_by": null,
+                "updated_by": null,
+                "deleted_by": null,
+                "created_at": "2026-05-24T22:15:23.000000Z",
+                "updated_at": "2026-05-24T22:15:23.000000Z",
+                "deleted_at": null,
+                "sucursal": {
+                    "id": 1,
+                    "nombre": "CJ MOTOS - CASA CENTRAL"
+                }
+            }
+        },
+        {
+            "id": 27,
+            "producto_id": 5,
+            "lote_id": 3,
+            "ubicacion_id": 3,
+            "nro_serie_chasis": "93YMT15XX8M500118",
+            "nro_motor": "G3L2E-014529",
+            "color_nombre": "Negro",
+            "anio_fabricacion": null,
+            "ano_modelo": null,
+            "estado_stock": "disponible",
+            "created_by": 1,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-24T22:15:23.000000Z",
+            "updated_at": "2026-05-24T22:15:23.000000Z",
+            "deleted_at": null,
+            "ubicacion": {
+                "id": 3,
+                "sucursal_id": 1,
+                "codigo_barras": "01-A1-03",
+                "pasillo": "A",
+                "rack": "A1",
+                "nivel": 3,
+                "estado": "LIBRE",
+                "tipo_almacenamiento": "VIN",
+                "capacidad_volumetrica": 2,
+                "created_by": null,
+                "updated_by": null,
+                "deleted_by": null,
+                "created_at": "2026-05-24T22:15:23.000000Z",
+                "updated_at": "2026-05-24T22:15:23.000000Z",
+                "deleted_at": null,
+                "sucursal": {
+                    "id": 1,
+                    "nombre": "CJ MOTOS - CASA CENTRAL"
+                }
+            }
+        },
+        {
+            "id": 28,
+            "producto_id": 5,
+            "lote_id": 3,
+            "ubicacion_id": 4,
+            "nro_serie_chasis": "93YMT15XX8M500119",
+            "nro_motor": "G3L2E-0145210",
+            "color_nombre": "Azul Racing",
+            "anio_fabricacion": null,
+            "ano_modelo": null,
+            "estado_stock": "disponible",
+            "created_by": 1,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-24T22:15:23.000000Z",
+            "updated_at": "2026-05-24T22:15:23.000000Z",
+            "deleted_at": null,
+            "ubicacion": {
+                "id": 4,
+                "sucursal_id": 1,
+                "codigo_barras": "01-A1-04",
+                "pasillo": "A",
+                "rack": "A1",
+                "nivel": 4,
+                "estado": "LIBRE",
+                "tipo_almacenamiento": "VIN",
+                "capacidad_volumetrica": 2,
+                "created_by": null,
+                "updated_by": null,
+                "deleted_by": null,
+                "created_at": "2026-05-24T22:15:23.000000Z",
+                "updated_at": "2026-05-24T22:15:23.000000Z",
+                "deleted_at": null,
+                "sucursal": {
+                    "id": 1,
+                    "nombre": "CJ MOTOS - CASA CENTRAL"
+                }
+            }
+        },
+        {
+            "id": 29,
+            "producto_id": 5,
+            "lote_id": 3,
+            "ubicacion_id": 5,
+            "nro_serie_chasis": "93YMT15XX8M500120",
+            "nro_motor": "G3L2E-0145211",
+            "color_nombre": "Gris Mate",
+            "anio_fabricacion": null,
+            "ano_modelo": null,
+            "estado_stock": "disponible",
+            "created_by": 1,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-24T22:15:23.000000Z",
+            "updated_at": "2026-05-24T22:15:23.000000Z",
+            "deleted_at": null,
+            "ubicacion": {
+                "id": 5,
+                "sucursal_id": 1,
+                "codigo_barras": "01-A2-01",
+                "pasillo": "A",
+                "rack": "A2",
+                "nivel": 1,
+                "estado": "LIBRE",
+                "tipo_almacenamiento": "VIN",
+                "capacidad_volumetrica": 2,
+                "created_by": null,
+                "updated_by": null,
+                "deleted_by": null,
+                "created_at": "2026-05-24T22:15:23.000000Z",
+                "updated_at": "2026-05-24T22:15:23.000000Z",
+                "deleted_at": null,
+                "sucursal": {
+                    "id": 1,
+                    "nombre": "CJ MOTOS - CASA CENTRAL"
+                }
+            }
+        },
+        {
+            "id": 30,
+            "producto_id": 5,
+            "lote_id": 3,
+            "ubicacion_id": 1,
+            "nro_serie_chasis": "93YMT15XX8M500121",
+            "nro_motor": "G3L2E-0145212",
+            "color_nombre": "Cian Cyber",
+            "anio_fabricacion": null,
+            "ano_modelo": null,
+            "estado_stock": "disponible",
+            "created_by": 1,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-24T22:15:23.000000Z",
+            "updated_at": "2026-05-24T22:15:23.000000Z",
+            "deleted_at": null,
+            "ubicacion": {
+                "id": 1,
+                "sucursal_id": 1,
+                "codigo_barras": "01-A1-01",
+                "pasillo": "A",
+                "rack": "A1",
+                "nivel": 1,
+                "estado": "LIBRE",
+                "tipo_almacenamiento": "VIN",
+                "capacidad_volumetrica": 2,
+                "created_by": null,
+                "updated_by": null,
+                "deleted_by": null,
+                "created_at": "2026-05-24T22:15:23.000000Z",
+                "updated_at": "2026-05-24T22:15:23.000000Z",
+                "deleted_at": null,
+                "sucursal": {
+                    "id": 1,
+                    "nombre": "CJ MOTOS - CASA CENTRAL"
+                }
+            }
+        },
+        {
+            "id": 31,
+            "producto_id": 5,
+            "lote_id": 4,
+            "ubicacion_id": 2,
+            "nro_serie_chasis": "93YMT15XX8M500122",
+            "nro_motor": "G3L2E-0145213",
+            "color_nombre": "Negro",
+            "anio_fabricacion": null,
+            "ano_modelo": null,
+            "estado_stock": "disponible",
+            "created_by": 1,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-24T22:15:23.000000Z",
+            "updated_at": "2026-05-24T22:15:23.000000Z",
+            "deleted_at": null,
+            "ubicacion": {
+                "id": 2,
+                "sucursal_id": 1,
+                "codigo_barras": "01-A1-02",
+                "pasillo": "A",
+                "rack": "A1",
+                "nivel": 2,
+                "estado": "LIBRE",
+                "tipo_almacenamiento": "VIN",
+                "capacidad_volumetrica": 2,
+                "created_by": null,
+                "updated_by": null,
+                "deleted_by": null,
+                "created_at": "2026-05-24T22:15:23.000000Z",
+                "updated_at": "2026-05-24T22:15:23.000000Z",
+                "deleted_at": null,
+                "sucursal": {
+                    "id": 1,
+                    "nombre": "CJ MOTOS - CASA CENTRAL"
+                }
+            }
+        },
+        {
+            "id": 32,
+            "producto_id": 5,
+            "lote_id": 4,
+            "ubicacion_id": 3,
+            "nro_serie_chasis": "93YMT15XX8M500123",
+            "nro_motor": "G3L2E-0145214",
+            "color_nombre": "Azul Racing",
+            "anio_fabricacion": null,
+            "ano_modelo": null,
+            "estado_stock": "disponible",
+            "created_by": 1,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-24T22:15:23.000000Z",
+            "updated_at": "2026-05-24T22:15:23.000000Z",
+            "deleted_at": null,
+            "ubicacion": {
+                "id": 3,
+                "sucursal_id": 1,
+                "codigo_barras": "01-A1-03",
+                "pasillo": "A",
+                "rack": "A1",
+                "nivel": 3,
+                "estado": "LIBRE",
+                "tipo_almacenamiento": "VIN",
+                "capacidad_volumetrica": 2,
+                "created_by": null,
+                "updated_by": null,
+                "deleted_by": null,
+                "created_at": "2026-05-24T22:15:23.000000Z",
+                "updated_at": "2026-05-24T22:15:23.000000Z",
+                "deleted_at": null,
+                "sucursal": {
+                    "id": 1,
+                    "nombre": "CJ MOTOS - CASA CENTRAL"
+                }
+            }
+        },
+        {
+            "id": 33,
+            "producto_id": 5,
+            "lote_id": 4,
+            "ubicacion_id": 4,
+            "nro_serie_chasis": "93YMT15XX8M500124",
+            "nro_motor": "G3L2E-0145215",
+            "color_nombre": "Gris Mate",
+            "anio_fabricacion": null,
+            "ano_modelo": null,
+            "estado_stock": "disponible",
+            "created_by": 1,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-24T22:15:23.000000Z",
+            "updated_at": "2026-05-24T22:15:23.000000Z",
+            "deleted_at": null,
+            "ubicacion": {
+                "id": 4,
+                "sucursal_id": 1,
+                "codigo_barras": "01-A1-04",
+                "pasillo": "A",
+                "rack": "A1",
+                "nivel": 4,
+                "estado": "LIBRE",
+                "tipo_almacenamiento": "VIN",
+                "capacidad_volumetrica": 2,
+                "created_by": null,
+                "updated_by": null,
+                "deleted_by": null,
+                "created_at": "2026-05-24T22:15:23.000000Z",
+                "updated_at": "2026-05-24T22:15:23.000000Z",
+                "deleted_at": null,
+                "sucursal": {
+                    "id": 1,
+                    "nombre": "CJ MOTOS - CASA CENTRAL"
+                }
+            }
+        },
+        {
+            "id": 34,
+            "producto_id": 5,
+            "lote_id": 4,
+            "ubicacion_id": 5,
+            "nro_serie_chasis": "93YMT15XX8M500125",
+            "nro_motor": "G3L2E-0145216",
+            "color_nombre": "Cian Cyber",
+            "anio_fabricacion": null,
+            "ano_modelo": null,
+            "estado_stock": "disponible",
+            "created_by": 1,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-24T22:15:23.000000Z",
+            "updated_at": "2026-05-24T22:15:23.000000Z",
+            "deleted_at": null,
+            "ubicacion": {
+                "id": 5,
+                "sucursal_id": 1,
+                "codigo_barras": "01-A2-01",
+                "pasillo": "A",
+                "rack": "A2",
+                "nivel": 1,
+                "estado": "LIBRE",
+                "tipo_almacenamiento": "VIN",
+                "capacidad_volumetrica": 2,
+                "created_by": null,
+                "updated_by": null,
+                "deleted_by": null,
+                "created_at": "2026-05-24T22:15:23.000000Z",
+                "updated_at": "2026-05-24T22:15:23.000000Z",
+                "deleted_at": null,
+                "sucursal": {
+                    "id": 1,
+                    "nombre": "CJ MOTOS - CASA CENTRAL"
+                }
+            }
+        },
+        {
+            "id": 35,
+            "producto_id": 5,
+            "lote_id": 4,
+            "ubicacion_id": 1,
+            "nro_serie_chasis": "93YMT15XX8M500126",
+            "nro_motor": "G3L2E-0145217",
+            "color_nombre": "Negro",
+            "anio_fabricacion": null,
+            "ano_modelo": null,
+            "estado_stock": "disponible",
+            "created_by": 1,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-24T22:15:23.000000Z",
+            "updated_at": "2026-05-24T22:15:23.000000Z",
+            "deleted_at": null,
+            "ubicacion": {
+                "id": 1,
+                "sucursal_id": 1,
+                "codigo_barras": "01-A1-01",
+                "pasillo": "A",
+                "rack": "A1",
+                "nivel": 1,
+                "estado": "LIBRE",
+                "tipo_almacenamiento": "VIN",
+                "capacidad_volumetrica": 2,
+                "created_by": null,
+                "updated_by": null,
+                "deleted_by": null,
+                "created_at": "2026-05-24T22:15:23.000000Z",
+                "updated_at": "2026-05-24T22:15:23.000000Z",
+                "deleted_at": null,
+                "sucursal": {
+                    "id": 1,
+                    "nombre": "CJ MOTOS - CASA CENTRAL"
+                }
+            }
+        },
+        {
+            "id": 36,
+            "producto_id": 5,
+            "lote_id": 4,
+            "ubicacion_id": 2,
+            "nro_serie_chasis": "93YMT15XX8M500127",
+            "nro_motor": "G3L2E-0145218",
+            "color_nombre": "Azul Racing",
+            "anio_fabricacion": null,
+            "ano_modelo": null,
+            "estado_stock": "disponible",
+            "created_by": 1,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-24T22:15:23.000000Z",
+            "updated_at": "2026-05-24T22:15:23.000000Z",
+            "deleted_at": null,
+            "ubicacion": {
+                "id": 2,
+                "sucursal_id": 1,
+                "codigo_barras": "01-A1-02",
+                "pasillo": "A",
+                "rack": "A1",
+                "nivel": 2,
+                "estado": "LIBRE",
+                "tipo_almacenamiento": "VIN",
+                "capacidad_volumetrica": 2,
+                "created_by": null,
+                "updated_by": null,
+                "deleted_by": null,
+                "created_at": "2026-05-24T22:15:23.000000Z",
+                "updated_at": "2026-05-24T22:15:23.000000Z",
+                "deleted_at": null,
+                "sucursal": {
+                    "id": 1,
+                    "nombre": "CJ MOTOS - CASA CENTRAL"
+                }
+            }
+        },
+        {
+            "id": 37,
+            "producto_id": 5,
+            "lote_id": 4,
+            "ubicacion_id": 3,
+            "nro_serie_chasis": "93YMT15XX8M500128",
+            "nro_motor": "G3L2E-0145219",
+            "color_nombre": "Gris Mate",
+            "anio_fabricacion": null,
+            "ano_modelo": null,
+            "estado_stock": "disponible",
+            "created_by": 1,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-24T22:15:23.000000Z",
+            "updated_at": "2026-05-24T22:15:23.000000Z",
+            "deleted_at": null,
+            "ubicacion": {
+                "id": 3,
+                "sucursal_id": 1,
+                "codigo_barras": "01-A1-03",
+                "pasillo": "A",
+                "rack": "A1",
+                "nivel": 3,
+                "estado": "LIBRE",
+                "tipo_almacenamiento": "VIN",
+                "capacidad_volumetrica": 2,
+                "created_by": null,
+                "updated_by": null,
+                "deleted_by": null,
+                "created_at": "2026-05-24T22:15:23.000000Z",
+                "updated_at": "2026-05-24T22:15:23.000000Z",
+                "deleted_at": null,
+                "sucursal": {
+                    "id": 1,
+                    "nombre": "CJ MOTOS - CASA CENTRAL"
+                }
+            }
+        },
+        {
+            "id": 38,
+            "producto_id": 5,
+            "lote_id": 4,
+            "ubicacion_id": 4,
+            "nro_serie_chasis": "93YMT15XX8M500129",
+            "nro_motor": "G3L2E-0145220",
+            "color_nombre": "Cian Cyber",
+            "anio_fabricacion": null,
+            "ano_modelo": null,
+            "estado_stock": "disponible",
+            "created_by": 1,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-24T22:15:23.000000Z",
+            "updated_at": "2026-05-24T22:15:23.000000Z",
+            "deleted_at": null,
+            "ubicacion": {
+                "id": 4,
+                "sucursal_id": 1,
+                "codigo_barras": "01-A1-04",
+                "pasillo": "A",
+                "rack": "A1",
+                "nivel": 4,
+                "estado": "LIBRE",
+                "tipo_almacenamiento": "VIN",
+                "capacidad_volumetrica": 2,
+                "created_by": null,
+                "updated_by": null,
+                "deleted_by": null,
+                "created_at": "2026-05-24T22:15:23.000000Z",
+                "updated_at": "2026-05-24T22:15:23.000000Z",
+                "deleted_at": null,
+                "sucursal": {
+                    "id": 1,
+                    "nombre": "CJ MOTOS - CASA CENTRAL"
+                }
+            }
+        },
+        {
+            "id": 39,
+            "producto_id": 5,
+            "lote_id": 4,
+            "ubicacion_id": 5,
+            "nro_serie_chasis": "93YMT15XX8M500130",
+            "nro_motor": "G3L2E-0145221",
+            "color_nombre": "Negro",
+            "anio_fabricacion": null,
+            "ano_modelo": null,
+            "estado_stock": "disponible",
+            "created_by": 1,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-24T22:15:23.000000Z",
+            "updated_at": "2026-05-24T22:15:23.000000Z",
+            "deleted_at": null,
+            "ubicacion": {
+                "id": 5,
+                "sucursal_id": 1,
+                "codigo_barras": "01-A2-01",
+                "pasillo": "A",
+                "rack": "A2",
+                "nivel": 1,
+                "estado": "LIBRE",
+                "tipo_almacenamiento": "VIN",
+                "capacidad_volumetrica": 2,
+                "created_by": null,
+                "updated_by": null,
+                "deleted_by": null,
+                "created_at": "2026-05-24T22:15:23.000000Z",
+                "updated_at": "2026-05-24T22:15:23.000000Z",
+                "deleted_at": null,
+                "sucursal": {
+                    "id": 1,
+                    "nombre": "CJ MOTOS - CASA CENTRAL"
+                }
+            }
+        },
+        {
+            "id": 40,
+            "producto_id": 5,
+            "lote_id": 4,
+            "ubicacion_id": 1,
+            "nro_serie_chasis": "93YMT15XX8M500131",
+            "nro_motor": "G3L2E-0145222",
+            "color_nombre": "Azul Racing",
+            "anio_fabricacion": null,
+            "ano_modelo": null,
+            "estado_stock": "disponible",
+            "created_by": 1,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-24T22:15:23.000000Z",
+            "updated_at": "2026-05-24T22:15:23.000000Z",
+            "deleted_at": null,
+            "ubicacion": {
+                "id": 1,
+                "sucursal_id": 1,
+                "codigo_barras": "01-A1-01",
+                "pasillo": "A",
+                "rack": "A1",
+                "nivel": 1,
+                "estado": "LIBRE",
+                "tipo_almacenamiento": "VIN",
+                "capacidad_volumetrica": 2,
+                "created_by": null,
+                "updated_by": null,
+                "deleted_by": null,
+                "created_at": "2026-05-24T22:15:23.000000Z",
+                "updated_at": "2026-05-24T22:15:23.000000Z",
+                "deleted_at": null,
+                "sucursal": {
+                    "id": 1,
+                    "nombre": "CJ MOTOS - CASA CENTRAL"
+                }
+            }
+        }
+    ],
+    "lotes": [
+        {
+            "id": 6,
+            "producto_id": 5,
+            "compra_id": 2,
+            "numero_lote": "LOTE-MT15-001",
+            "precio_compra_unitario": "9500.00",
+            "precio_venta_publico": "15000.00",
+            "precio_mayorista": "14500.00",
+            "moneda": "PEN",
+            "tipo_cambio": null,
+            "fecha_fabricacion": "2025-01-01",
+            "fecha_vencimiento": null,
+            "created_by": 1,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-24T22:15:23.000000Z",
+            "updated_at": "2026-05-24T22:15:23.000000Z",
+            "deleted_at": null,
+            "cantidad_comprada": 10,
+            "cantidad_vendida": 0,
+            "stock_actual": 10,
+            "stock_reservado": 0,
+            "stock_en_transito": 0,
+            "porcentaje_vendido": 0,
+            "esta_completamente_vendido": false,
+            "unidades_fisicas": [
+                {
+                    "id": 51,
+                    "producto_id": 6,
+                    "lote_id": 6,
+                    "ubicacion_id": 2,
+                    "nro_serie_chasis": "93KDUKE25XM7001111",
+                    "nro_motor": "DUKE250-7111",
+                    "color_nombre": "Plateado",
+                    "anio_fabricacion": null,
+                    "ano_modelo": null,
+                    "estado_stock": "disponible",
+                    "created_by": 1,
+                    "updated_by": null,
+                    "deleted_by": null,
+                    "created_at": "2026-05-24T22:15:23.000000Z",
+                    "updated_at": "2026-05-24T22:15:23.000000Z",
+                    "deleted_at": null
+                },
+                {
+                    "id": 52,
+                    "producto_id": 6,
+                    "lote_id": 6,
+                    "ubicacion_id": 3,
+                    "nro_serie_chasis": "93KDUKE25XM7001112",
+                    "nro_motor": "DUKE250-7112",
+                    "color_nombre": "Naranja KTM",
+                    "anio_fabricacion": null,
+                    "ano_modelo": null,
+                    "estado_stock": "disponible",
+                    "created_by": 1,
+                    "updated_by": null,
+                    "deleted_by": null,
+                    "created_at": "2026-05-24T22:15:23.000000Z",
+                    "updated_at": "2026-05-24T22:15:23.000000Z",
+                    "deleted_at": null
+                },
+                {
+                    "id": 53,
+                    "producto_id": 6,
+                    "lote_id": 6,
+                    "ubicacion_id": 4,
+                    "nro_serie_chasis": "93KDUKE25XM7001113",
+                    "nro_motor": "DUKE250-7113",
+                    "color_nombre": "Negro",
+                    "anio_fabricacion": null,
+                    "ano_modelo": null,
+                    "estado_stock": "disponible",
+                    "created_by": 1,
+                    "updated_by": null,
+                    "deleted_by": null,
+                    "created_at": "2026-05-24T22:15:23.000000Z",
+                    "updated_at": "2026-05-24T22:15:23.000000Z",
+                    "deleted_at": null
+                },
+                {
+                    "id": 54,
+                    "producto_id": 6,
+                    "lote_id": 6,
+                    "ubicacion_id": 5,
+                    "nro_serie_chasis": "93KDUKE25XM7001114",
+                    "nro_motor": "DUKE250-7114",
+                    "color_nombre": "Blanco",
+                    "anio_fabricacion": null,
+                    "ano_modelo": null,
+                    "estado_stock": "disponible",
+                    "created_by": 1,
+                    "updated_by": null,
+                    "deleted_by": null,
+                    "created_at": "2026-05-24T22:15:23.000000Z",
+                    "updated_at": "2026-05-24T22:15:23.000000Z",
+                    "deleted_at": null
+                },
+                {
+                    "id": 55,
+                    "producto_id": 6,
+                    "lote_id": 6,
+                    "ubicacion_id": 1,
+                    "nro_serie_chasis": "93KDUKE25XM7001115",
+                    "nro_motor": "DUKE250-7115",
+                    "color_nombre": "Plateado",
+                    "anio_fabricacion": null,
+                    "ano_modelo": null,
+                    "estado_stock": "disponible",
+                    "created_by": 1,
+                    "updated_by": null,
+                    "deleted_by": null,
+                    "created_at": "2026-05-24T22:15:23.000000Z",
+                    "updated_at": "2026-05-24T22:15:23.000000Z",
+                    "deleted_at": null
+                },
+                {
+                    "id": 56,
+                    "producto_id": 6,
+                    "lote_id": 6,
+                    "ubicacion_id": 2,
+                    "nro_serie_chasis": "93KDUKE25XM7001116",
+                    "nro_motor": "DUKE250-7116",
+                    "color_nombre": "Naranja KTM",
+                    "anio_fabricacion": null,
+                    "ano_modelo": null,
+                    "estado_stock": "disponible",
+                    "created_by": 1,
+                    "updated_by": null,
+                    "deleted_by": null,
+                    "created_at": "2026-05-24T22:15:23.000000Z",
+                    "updated_at": "2026-05-24T22:15:23.000000Z",
+                    "deleted_at": null
+                },
+                {
+                    "id": 57,
+                    "producto_id": 6,
+                    "lote_id": 6,
+                    "ubicacion_id": 3,
+                    "nro_serie_chasis": "93KDUKE25XM7001117",
+                    "nro_motor": "DUKE250-7117",
+                    "color_nombre": "Negro",
+                    "anio_fabricacion": null,
+                    "ano_modelo": null,
+                    "estado_stock": "disponible",
+                    "created_by": 1,
+                    "updated_by": null,
+                    "deleted_by": null,
+                    "created_at": "2026-05-24T22:15:23.000000Z",
+                    "updated_at": "2026-05-24T22:15:23.000000Z",
+                    "deleted_at": null
+                },
+                {
+                    "id": 58,
+                    "producto_id": 6,
+                    "lote_id": 6,
+                    "ubicacion_id": 4,
+                    "nro_serie_chasis": "93KDUKE25XM7001118",
+                    "nro_motor": "DUKE250-7118",
+                    "color_nombre": "Blanco",
+                    "anio_fabricacion": null,
+                    "ano_modelo": null,
+                    "estado_stock": "disponible",
+                    "created_by": 1,
+                    "updated_by": null,
+                    "deleted_by": null,
+                    "created_at": "2026-05-24T22:15:23.000000Z",
+                    "updated_at": "2026-05-24T22:15:23.000000Z",
+                    "deleted_at": null
+                },
+                {
+                    "id": 59,
+                    "producto_id": 6,
+                    "lote_id": 6,
+                    "ubicacion_id": 5,
+                    "nro_serie_chasis": "93KDUKE25XM7001119",
+                    "nro_motor": "DUKE250-7119",
+                    "color_nombre": "Plateado",
+                    "anio_fabricacion": null,
+                    "ano_modelo": null,
+                    "estado_stock": "disponible",
+                    "created_by": 1,
+                    "updated_by": null,
+                    "deleted_by": null,
+                    "created_at": "2026-05-24T22:15:23.000000Z",
+                    "updated_at": "2026-05-24T22:15:23.000000Z",
+                    "deleted_at": null
+                },
+                {
+                    "id": 60,
+                    "producto_id": 6,
+                    "lote_id": 6,
+                    "ubicacion_id": 1,
+                    "nro_serie_chasis": "93KDUKE25XM7001120",
+                    "nro_motor": "DUKE250-7120",
+                    "color_nombre": "Naranja KTM",
+                    "anio_fabricacion": null,
+                    "ano_modelo": null,
+                    "estado_stock": "disponible",
+                    "created_by": 1,
+                    "updated_by": null,
+                    "deleted_by": null,
+                    "created_at": "2026-05-24T22:15:23.000000Z",
+                    "updated_at": "2026-05-24T22:15:23.000000Z",
+                    "deleted_at": null
+                }
+            ]
+        },
+        {
+            "id": 7,
+            "producto_id": 5,
+            "compra_id": 2,
+            "numero_lote": "LOTE-MT15-002",
+            "precio_compra_unitario": "9500.00",
+            "precio_venta_publico": "15000.00",
+            "precio_mayorista": "14500.00",
+            "moneda": "PEN",
+            "tipo_cambio": null,
+            "fecha_fabricacion": "2025-03-15",
+            "fecha_vencimiento": null,
+            "created_by": 1,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-24T22:15:23.000000Z",
+            "updated_at": "2026-05-24T22:15:23.000000Z",
+            "deleted_at": null,
+            "cantidad_comprada": 10,
+            "cantidad_vendida": 0,
+            "stock_actual": 10,
+            "stock_reservado": 0,
+            "stock_en_transito": 0,
+            "porcentaje_vendido": 0,
+            "esta_completamente_vendido": false,
+            "unidades_fisicas": []
+        }
+    ]
+}
+
+
+// ==========================================
+// ENUMS / LITERAL TYPES (Basados en tu BD)
+// ==========================================
+export type UnidadMedida = 'unidad' | 'par' | 'set' | 'caja' | 'litro' | 'galon';
+
+export type TipoVehiculo = 'Pistera' | 'Chacra / Todo Terreno' | 'Scooter' | 'Cruiser' | 'Cuatrimoto (ATV)' | 'UTV' | 'Carguero';
+export type CicloMotor = '2 Tiempos (2T)' | '4 Tiempos (4T)';
+export type TipoMotor = 'Monocilíndrico' | 'Bicilíndrico' | 'Tricilíndrico' | 'Tetracilíndrico' | 'V-Twin';
+export type NroValvulas = '1' | '2' | '3' | '4' | '5' | '6' | '7' | '8' | '9' | '10';
+export type Alimentacion = 'Carburador' | 'Inyección Electrónica (EFI)';
+export type SistemaRefrigeracion = 'Aire' | 'Líquida' | 'Aceite' | 'Aire asistido por ventilador';
+export type SistemaEncendido = 'Eléctrico' | 'Patada' | 'Ambos';
+export type TipoTransmision = 'Mecánica' | 'Automática (CVT)' | 'Semiautomática';
+export type TransmisionFinal = 'Cadena' | 'Cardán (Eje)' | 'Correa';
+export type TipoTraccion = '2WD (4x2)' | '4WD (4x4)' | '4WD con Bloqueo de Diferencial';
+export type TipoClutch = 'Húmedo' | 'Seco' | 'Anti-rebote' | 'Automático Centrífugo';
+export type TipoChasis = 'Tipo viga' | 'Tipo tubular' | 'Cuna de acero';
+export type SuspensionDelantera = 'Horquilla Telescópica' | 'Horquilla Invertida' | 'Doble brazo en A (Independiente)';
+export type SuspensionTrasera = 'Monoamortiguador' | 'Doble Amortiguador' | 'Brazo oscilante con doble amortiguador';
+export type FrenoTipo = 'Tambor' | 'Disco Hidráulico' | 'Disco Ventilado' | 'Doble Disco Hidráulico';
+export type TecnologiaFrenado = 'ABS Dual Channel' | 'ABS Single Channel' | 'CBS' | 'Ninguno';
+export type NormaEmisiones = 'Euro 3' | 'Euro 4' | 'Euro 5' | 'EPA';
+export type PosicionManejo = 'Agresiva' | 'Ergonómica' | 'Touring' | 'Trabajo / Utilitaria';
+export type TipoIluminacion = 'Halógeno' | 'LED' | 'Mixto';
+export type TipoTablero = 'Analógico' | 'Digital' | 'Mixto' | 'Pantalla TFT / LCD';
+export type Moneda = 'PEN' | 'USD' | 'CNY' | 'EUR';
+
+export type EstadoStockUnidad = 'disponible' | 'vendido' | 'separado' | 'transito';
+
+// ==========================================
+// INTERFACES DE MODELOS AUXILIARES
+// ==========================================
+export interface User {
+    id: number;
+    nombres?: string;
+    username?: string;
+    email?: string;
+}
+
+export interface Categoria {
+    id: number;
+    nombre: string;
+    descripcion: string | null;
+    esta_activo: boolean;
+    created_at: string;
+    updated_at: string;
+    deleted_at: string | null;
+}
+
+export interface Marca {
+    id: number;
+    nombre: string;
+    descripcion: string | null;
+    logo: string | null;
+    esta_activo: boolean;
+}
+
+export interface Sucursal {
+    id: number;
+    codigo: string;
+    ruc: string | null;
+    nombre: string;
+    direccion: string;
+    telefono: string | null;
+    email_contacto: string | null;
+    ciudad: string;
+    esta_activo: boolean;
+    es_principal: boolean;
+}
+
+// ==========================================
+// COMPRA DETALLE (para saber cuánto ingresó por lote)
+// ==========================================
+export interface CompraDetalle {
+    id: number;
+    compra_id: number;
+    producto_id: number;
+    lote_id: number;
+    cantidad_pedida: number;
+    cantidad_recibida: number;
+    precio_unitario: number;
+    subtotal: string;
+    created_by: number | null;
+    updated_by: number | null;
+    deleted_by: number | null;
+    created_at: string;
+    updated_at: string;
+    deleted_at: string | null;
+}
+
+// ==========================================
+// INTERFACES PRINCIPALES DE TU SISTEMA
+// ==========================================
+
+export interface Lote {
+    id: number;
+    producto_id: number;
+    compra_id: number | null;
+    numero_lote: string;
+    precio_compra_unitario: string;
+    precio_venta_publico: string;
+    precio_mayorista: string | null;
+    moneda: Moneda;
+    tipo_cambio: string | null;
+    fecha_fabricacion: string | null;
+    fecha_vencimiento: string | null;
+    created_by: number | null;
+    updated_by: number | null;
+    deleted_by: number | null;
+    created_at: string;
+    updated_at: string;
+    deleted_at: string | null;
+    // Campos calculados (vienen del backend)
+    cantidad_comprada?: string | number;
+    cantidad_vendida?: number;
+    stock_actual?: number;
+    stock_reservado?: number;
+    stock_en_transito?: number;
+    porcentaje_vendido?: number;
+    esta_completamente_vendido?: boolean;
+    cantidad_unidades?: number;
+    compra_detalles?: CompraDetalle[];
+    venta_detalles?: any[];
+}
+
+export interface UnidadFisica {
+    id: number;
+    producto_id: number;
+    lote_id: number;
+    ubicacion_id: number;
+    ubicacion?: {
+        id: number;
+        sucursal_id: number;
+        sucursal?: {
+            id: number;
+            nombre: string;
+        };
+    };
+    nro_serie_chasis: string;
+    nro_motor: string | null;
+    color_nombre: string | null;
+    anio_fabricacion: number | null;
+    ano_modelo: number | null;
+    estado_stock: EstadoStockUnidad;
+    created_by: number | null;
+    updated_by: number | null;
+    deleted_by: number | null;
+    created_at: string;
+    updated_at: string;
+    deleted_at: string | null;
+}
+
+export interface ProductoEspecificaciones {
+    id: number;
+    producto_id: number;
+    tipo_vehiculo: TipoVehiculo | null;
+    cilindraje: string | null;
+    ciclo_motor: CicloMotor | null;
+    tipo_motor: TipoMotor | null;
+    nro_valvulas: NroValvulas | null;
+    potencia_maxima: string | null;
+    torque_maximo: string | null;
+    alimentacion: Alimentacion | null;
+    sistema_refrigeracion: SistemaRefrigeracion | null;
+    sistema_encendido: SistemaEncendido | null;
+    tipo_transmision: TipoTransmision | null;
+    transmision_detalle: string | null;
+    transmision_final: TransmisionFinal | null;
+    tipo_traccion: TipoTraccion | null;
+    tipo_clutch: TipoClutch | null;
+    tipo_chasis: TipoChasis | null;
+    suspension_delantera: SuspensionDelantera | null;
+    suspension_trasera: SuspensionTrasera | null;
+    freno_delantero_tipo: FrenoTipo | null;
+    freno_trasero_tipo: FrenoTipo | null;
+    tecnologia_frenado: TecnologiaFrenado | null;
+    medida_neumatico_delantero: string | null;
+    medida_neumatico_trasero: string | null;
+    tipo_rin: string | null;
+    peso_seco_kg: string | null;
+    capacidad_tanque_galones: string | null;
+    capacidad_carga_kg: string | null;
+    dimensiones_largo_ancho_alto: string | null;
+    distancia_suelo_mm: string | null;
+    anio_fabricacion_modelo: string | null;
+    norma_emisiones: NormaEmisiones | null;
+    posicion_manejo: PosicionManejo | null;
+    tipo_iluminacion: TipoIluminacion | null;
+    tipo_tablero: TipoTablero | null;
+    extras_equipamiento: string | null;
+    material_construccion: string | null;
+    nro_parte_fabricante: string | null;
+    modelos_compatibles: string | null;
+    origen_pais: string | null;
+    created_by: number | null;
+    updated_by: number | null;
+    deleted_by: number | null;
+    created_at: string;
+    updated_at: string;
+    deleted_at: string | null;
+}
+
+export interface Producto {
+    id: number;
+    codigo_sku: string;
+    codigo_barras: string | null;
+    nombre: string;
+    slug: string;
+    descripcion_corta: string | null;
+    descripcion_detallada: string | null;
+    categoria_id: number;
+    marca_id: number;
+    porcentaje_igv: string;
+    unidad_medida: UnidadMedida;
+    stock_minimo_alerta: number;
+    es_vehiculo: boolean | number;
+    maneja_lote: boolean | number;
+    imagen_principal: string | null;
+    esta_activo: boolean | number;
+    created_by: number | null;
+    updated_by: number | null;
+    deleted_by: number | null;
+    created_at: string;
+    updated_at: string;
+    deleted_at: string | null;
+
+    // Campos calculados (vienen del backend - Index)
+    cantidad_vehiculos: number;
+    cantidad_lotes: number;
+    cantidad_repuestos_total: string;
+    stock_general: number;
+    total_ingresado: number;
+
+    // Campos calculados (vienen del backend - Show)
+    precio_compra_actual: number;
+    precio_venta_actual: number;
+    precio_compra_formateado?: string;
+    precio_venta_formateado?: string;
+    margen_ganancia?: number;
+    margen_porcentaje?: number;
+
+    // Campos para tooltip de inventario
+    stocks_otras_sucursales?: {
+        sucursal_id?: number;
+        sucursal_nombre: string;
+        stock: number;
+    }[];
+    stock_en_sucursal_actual?: number;
+    sucursal_actual_id?: number | null;
+    sucursal_actual_nombre?: string;
+    puede_ver_todo?: boolean;
+
+    // Relaciones
+    categoria: Categoria;
+    marca?: Marca;
+    especificaciones: ProductoEspecificaciones | null;
+    unidades_fisicas: UnidadFisica[];
+    lotes: Lote[];
+
+    // Auditoría
+    creado_por: Pick<User, 'id' | 'nombres' | 'username'> | null;
+    actualizado_por: Pick<User, 'id' | 'nombres' | 'username'> | null;
+    eliminado_por: Pick<User, 'id' | 'nombres' | 'username'> | null;
+}
+
+
+// ==========================================
+// RESUMEN POR LOTE (para reportes)
+// ==========================================
+
+export interface ResumenLote {
+    id: number;
+    numero_lote: string;
+    producto_nombre: string;
+    producto_codigo: string;
+    precio_compra: number;
+    precio_venta: number;
+    cantidad_comprada: number;
+    cantidad_vendida: number;
+    stock_restante: number;
+    porcentaje_vendido: number;
+    esta_completamente_vendido: boolean;
+}
+
+
+import AppLayout from '@/layouts/app-layout';
+import { Head } from '@inertiajs/react';
+import { useState } from 'react';
+import { FileText, Settings, Layers, Package } from 'lucide-react';
+
+import { Producto } from './types/producto';
+import GeneralInfoTab from './components/detailProducto/GeneralInfoTab';
+import InventoryTab from './components/detailProducto/InventoryTab';
+import FTechnicalTab from './components/detailProducto/FTechnicalTab';
+import { RUTE_PRODUCTS_PATHS } from '@/lib/paths';
+
+interface Props {
+    producto: Producto;
+    sucursalActualId: number | null;
+    puedeVerTodo: boolean;
+}
+
+export default function DetailProduct({ producto, sucursalActualId, puedeVerTodo }: Props) {
+    const breadCrumbs = [
+        { title: 'Panel de Control', href: route('dashboard') },
+        { title: 'Inventario', href: '#' },
+        { title: 'Productos', href: '/inventario/productos' },
+        { title: 'Detalle Producto', href: '#' },
+        { title: `${producto.nombre}`, href: '#' }
+    ];
+
+    const [activeTab, setActiveTab] = useState<'comercial' | 'inventario' | 'tecnica' | 'lotes'>('comercial');
+
+    // Validaciones
+    const esVehiculo = Number(producto.es_vehiculo) === 1;
+    const estaActivo = Number(producto.esta_activo) === 1;
+    const manejaLotes = Number(producto.maneja_lote) === 1;
+    const imagenPrincipal = producto.imagen_principal;
+    const categoriaTexto = producto.categoria?.nombre || 'N/A';
+    const subPATHS = RUTE_PRODUCTS_PATHS[categoriaTexto] || RUTE_PRODUCTS_PATHS['default'];
+    const urlImage = imagenPrincipal ? `/storage/${subPATHS}/${imagenPrincipal}` : '/storage/images/no-image.png';
+
+    // Agregar propiedades faltantes al producto para los componentes hijos
+    const productoConStock = {
+        ...producto,
+        sucursales: producto.stocks_otras_sucursales || [],
+        stock_minimo_alerta: producto.stock_minimo_alerta || 0,
+    };
+
+    return (
+        <AppLayout breadcrumbs={breadCrumbs}>
+            <Head title={`Detalle - ${producto.nombre}`} />
+
+            <div className="flex h-full flex-1 flex-col gap-6 text-zinc-100 bg-black min-h-screen p-2">
+
+                {/* Header Card Principal */}
+                <div className="relative flex flex-col md:flex-row items-center md:items-start gap-6 p-6 rounded-xl border border-zinc-800/60 bg-zinc-900/20 backdrop-blur-sm">
+                    <div className="w-28 h-28 bg-zinc-950 border border-zinc-800/80 rounded-xl flex items-center justify-center p-3 flex-shrink-0">
+                        {imagenPrincipal ? (
+                            <img
+                                src={urlImage}
+                                alt={producto.nombre}
+                                className="max-w-full max-h-full object-contain rounded-lg"
+                                onError={(e) => { (e.target as HTMLImageElement).src = '/storage/images/no-image.png' }}
+                            />
+                        ) : (
+                            <div className="text-zinc-600 text-xs italic">Sin imagen</div>
+                        )}
+                    </div>
+
+                    <div className="flex-1 space-y-2 text-center md:text-left w-full">
+                        <div className="flex flex-wrap items-center justify-center md:justify-start gap-3">
+                            <h1 className="text-2xl font-bold tracking-tight text-white">{producto.nombre}</h1>
+
+                            <span className={`px-2 py-0.5 text-xs font-semibold rounded-full border ${estaActivo
+                                ? 'bg-emerald-500/10 text-emerald-400 border-emerald-500/20'
+                                : 'bg-zinc-500/10 text-zinc-400 border-zinc-500/20'
+                                }`}>
+                                ● {estaActivo ? 'Activo' : 'Inactivo'}
+                            </span>
+
+                            <span className="px-2 py-0.5 text-xs font-semibold rounded-full bg-amber-500/10 text-amber-400 border border-amber-500/20">
+                                {esVehiculo ? 'Vehículo' : 'Repuesto'}
+                            </span>
+                        </div>
+
+                        <div className="flex flex-wrap items-center justify-center md:justify-start gap-4 text-xs font-mono text-zinc-400">
+                            <div>
+                                <span className="text-zinc-500">SKU:</span>{' '}
+                                <span className="bg-zinc-900 px-2 py-0.5 rounded border border-zinc-800 text-zinc-200">
+                                    {producto.codigo_sku || 'N/A'}
+                                </span>
+                            </div>
+                            {producto.codigo_barras && (
+                                <div>
+                                    <span className="text-zinc-500">EAN:</span>{' '}
+                                    <span className="bg-zinc-900 px-2 py-0.5 rounded border border-zinc-800 text-zinc-200">
+                                        {producto.codigo_barras}
+                                    </span>
+                                </div>
+                            )}
+                        </div>
+
+                        <div className="flex flex-wrap items-center justify-center md:justify-start gap-6 text-xs pt-2 text-zinc-400">
+                            <div>
+                                Línea:{' '}
+                                <strong className="text-zinc-200 font-medium bg-zinc-900 px-2 py-0.5 rounded border border-zinc-800/60">
+                                    {producto.categoria?.nombre || 'N/A'}
+                                </strong>
+                            </div>
+                            <div>
+                                Marca:{' '}
+                                <strong className="text-amber-400 font-medium bg-zinc-900 px-2 py-0.5 rounded border border-zinc-800/60">
+                                    {producto.marca?.nombre || 'N/A'}
+                                </strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                {/* Switcher de Pestañas */}
+                <div className="flex items-center gap-1 p-1 bg-zinc-900/60 border border-zinc-800/80 rounded-xl w-max max-w-full overflow-x-auto">
+                    <button
+                        onClick={() => setActiveTab('comercial')}
+                        className={`flex items-center gap-2 px-4 py-2 text-xs font-medium rounded-lg transition whitespace-nowrap ${activeTab === 'comercial'
+                            ? 'bg-zinc-800 text-white shadow-md border border-zinc-700/50'
+                            : 'text-zinc-400 hover:text-zinc-200'
+                            }`}
+                    >
+                        <FileText size={14} /> Información Comercial
+                    </button>
+
+                    <button
+                        onClick={() => setActiveTab('inventario')}
+                        className={`flex items-center gap-2 px-4 py-2 text-xs font-medium rounded-lg transition whitespace-nowrap ${activeTab === 'inventario'
+                            ? 'bg-zinc-800 text-white shadow-md border border-zinc-700/50'
+                            : 'text-zinc-400 hover:text-zinc-200'
+                            }`}
+                    >
+                        <Layers size={14} /> Control de Inventario
+                    </button>
+
+                    {esVehiculo && (
+                        <button
+                            onClick={() => setActiveTab('tecnica')}
+                            className={`flex items-center gap-2 px-4 py-2 text-xs font-medium rounded-lg transition whitespace-nowrap ${activeTab === 'tecnica'
+                                ? 'bg-zinc-800 text-white shadow-md border border-zinc-700/50'
+                                : 'text-zinc-400 hover:text-zinc-200'
+                                }`}
+                        >
+                            <Settings size={14} /> Ficha de Ingeniería
+                        </button>
+                    )}
+
+                    {manejaLotes && (
+                        <button
+                            onClick={() => setActiveTab('lotes')}
+                            className={`flex items-center gap-2 px-4 py-2 text-xs font-medium rounded-lg transition whitespace-nowrap ${activeTab === 'lotes'
+                                ? 'bg-zinc-800 text-white shadow-md border border-zinc-700/50'
+                                : 'text-zinc-400 hover:text-zinc-200'
+                                }`}
+                        >
+                            <Package size={14} /> Gestión de Lotes
+                        </button>
+                    )}
+                </div>
+
+                {/* Inyección Dinámica de Subcomponentes */}
+                <div className="w-full mt-2">
+                    {activeTab === 'comercial' && <GeneralInfoTab producto={productoConStock} />}
+                    {activeTab === 'inventario' && (
+                        <InventoryTab
+                            producto={productoConStock}
+                            stockMinimoAlerta={producto.stock_minimo_alerta || 0}
+                        />
+                    )}
+                    {activeTab === 'tecnica' && esVehiculo && (
+                        <FTechnicalTab especificaciones={producto.especificaciones ?? null} />
+                    )}
+                    {activeTab === 'lotes' && manejaLotes && (
+                        <div className="p-6 rounded-xl border border-zinc-800 bg-zinc-900/10">
+                            <h3 className="text-sm font-bold mb-4">Gestión de Lotes</h3>
+                            <div className="space-y-3">
+                                {producto.lotes?.map((lote) => (
+                                    <div key={lote.id} className="p-4 rounded-lg border border-zinc-800 bg-zinc-900/30">
+                                        <div className="flex justify-between items-start">
+                                            <div>
+                                                <p className="font-mono font-bold text-emerald-400">{lote.numero_lote}</p>
+                                                <p className="text-xs text-zinc-500">Fabricación: {lote.fecha_fabricacion || 'N/A'}</p>
+                                            </div>
+                                            <div className="text-right">
+                                                <p className="text-sm font-bold">{lote.precio_venta_publico} {lote.moneda}</p>
+                                                <p className="text-xs text-zinc-500">Costo: {lote.precio_compra_unitario} {lote.moneda}</p>
+                                            </div>
+                                        </div>
+                                        <div className="grid grid-cols-3 gap-4 mt-3 pt-3 border-t border-zinc-800">
+                                            <div>
+                                                <p className="text-[10px] text-zinc-500">Compradas</p>
+                                                <p className="text-sm font-mono">{lote.cantidad_comprada || 0} und</p>
+                                            </div>
+                                            <div>
+                                                <p className="text-[10px] text-zinc-500">Vendidas</p>
+                                                <p className="text-sm font-mono">{lote.cantidad_vendida || 0} und</p>
+                                            </div>
+                                            <div>
+                                                <p className="text-[10px] text-zinc-500">Stock Actual</p>
+                                                <p className="text-sm font-mono font-bold text-emerald-400">{lote.stock_actual || 0} und</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                ))}
+                                {(!producto.lotes || producto.lotes.length === 0) && (
+                                    <p className="text-center text-zinc-500 py-8">No hay lotes registrados para este producto.</p>
+                                )}
+                            </div>
+                        </div>
+                    )}
+                </div>
+            </div>
+        </AppLayout>
+    );
+}
+
+import { ProductoEspecificaciones } from '../../types/producto';
+
+interface Props {
+    especificaciones: ProductoEspecificaciones | null;
+}
+
+export default function TechnicalTab({ especificaciones }: Props) {
+    // ✅ Verificación correcta para null
+    if (!especificaciones) {
+        return (
+            <div className="p-8 border border-dashed border-zinc-800 rounded-xl text-center text-sm text-zinc-500 italic animate-in fade-in duration-150">
+                Este artículo no cuenta con especificaciones de ingeniería asignadas.
+            </div>
+        );
+    }
+
+    // Si especificaciones es un objeto (no null), mostrar los datos
+    const Row = ({ label, value, fullWidth = false }: { label: string; value: string | number | null | undefined; fullWidth?: boolean }) => (
+        <div className={`flex ${fullWidth ? 'flex-col gap-1 py-3' : 'justify-between items-center py-2'} border-b border-zinc-900 text-xs`}>
+            <span className="text-zinc-500">{label}</span>
+            <span className={`text-zinc-200 font-medium ${fullWidth ? 'text-left bg-zinc-950/40 p-2 rounded border border-zinc-900/60 font-mono break-words' : 'text-right break-words max-w-[65%]'}`}>
+                {value ?? '—'}
+            </span>
+        </div>
+    );
+
+    return (
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 animate-in fade-in duration-150">
+            {/* GRUPO 1: TREN MOTORIZADO */}
+            <div className="p-5 rounded-xl border border-zinc-800 bg-zinc-900/10 space-y-1">
+                <h4 className="text-xs font-bold text-amber-400 uppercase tracking-wider border-b border-zinc-800 pb-2 mb-3">⚙️ Motor y Propulsión</h4>
+                <Row label="Tipo de Vehículo" value={especificaciones.tipo_vehiculo} />
+                <Row label="Cilindraje" value={especificaciones.cilindraje} />
+                <Row label="Ciclo de Motor" value={especificaciones.ciclo_motor} />
+                <Row label="Configuración del Bloque" value={especificaciones.tipo_motor} />
+                <Row label="Número de Válvulas" value={especificaciones.nro_valvulas} />
+                <Row label="Potencia Máxima" value={especificaciones.potencia_maxima} />
+                <Row label="Torque Máximo" value={especificaciones.torque_maximo} />
+                <Row label="Alimentación" value={especificaciones.alimentacion} />
+                <Row label="Sistema de Refrigeración" value={especificaciones.sistema_refrigeracion} />
+                <Row label="Tipo de Encendido" value={especificaciones.sistema_encendido} />
+                <Row label="Norma de Emisiones" value={especificaciones.norma_emisiones} />
+                <Row label="País de Origen" value={especificaciones.origen_pais} />
+            </div>
+
+            {/* GRUPO 2: TRANSMISIÓN Y SUSPENSIÓN */}
+            <div className="p-5 rounded-xl border border-zinc-800 bg-zinc-900/10 space-y-1">
+                <h4 className="text-xs font-bold text-blue-400 uppercase tracking-wider border-b border-zinc-800 pb-2 mb-3">⛓️ Transmisión y Chasis</h4>
+                <Row label="Tipo de Transmisión" value={especificaciones.tipo_transmision} />
+                <Row label="Transmisión Final" value={especificaciones.transmision_final} />
+                <Row label="Tipo de Tracción" value={especificaciones.tipo_traccion} />
+                <Row label="Embrague / Clutch" value={especificaciones.tipo_clutch} />
+                <Row label="Estructura Chasis" value={especificaciones.tipo_chasis} />
+                <Row label="Suspensión Delantera" value={especificaciones.suspension_delantera} />
+                <Row label="Suspensión Trasera" value={especificaciones.suspension_trasera} />
+                <Row label="Posición de Manejo" value={especificaciones.posicion_manejo} />
+                <Row label="Detalle de Transmisión" value={especificaciones.transmision_detalle} fullWidth={!!especificaciones.transmision_detalle} />
+            </div>
+
+            {/* GRUPO 3: FRENOS Y RUEDAS */}
+            <div className="p-5 rounded-xl border border-zinc-800 bg-zinc-900/10 space-y-1">
+                <h4 className="text-xs font-bold text-emerald-400 uppercase tracking-wider border-b border-zinc-800 pb-2 mb-3">⭕ Frenado y Neumáticos</h4>
+                <Row label="Freno Delantero" value={especificaciones.freno_delantero_tipo} />
+                <Row label="Freno Trasero" value={especificaciones.freno_trasero_tipo} />
+                <Row label="Asistencia / Tecnología Frenado" value={especificaciones.tecnologia_frenado} />
+                <Row label="Neumático Delantero" value={especificaciones.medida_neumatico_delantero} />
+                <Row label="Neumático Trasero" value={especificaciones.medida_neumatico_trasero} />
+                <Row label="Tipo de Rin" value={especificaciones.tipo_rin} />
+            </div>
+
+            {/* GRUPO 4: DIMENSIONES Y COMPONENTES */}
+            <div className="p-5 rounded-xl border border-zinc-800 bg-zinc-900/10 space-y-1">
+                <h4 className="text-xs font-bold text-purple-400 uppercase tracking-wider border-b border-zinc-800 pb-2 mb-3">📐 Dimensiones, Carga y Eléctrico</h4>
+                <Row label="Peso en Seco" value={especificaciones.peso_seco_kg ? `${especificaciones.peso_seco_kg} kg` : null} />
+                <Row label="Tanque Combustible" value={especificaciones.capacidad_tanque_galones} />
+                <Row label="Capacidad de Carga Máx" value={especificaciones.capacidad_carga_kg ? `${especificaciones.capacidad_carga_kg} kg` : null} />
+                <Row label="Dimensiones (L x An x Al)" value={especificaciones.dimensiones_largo_ancho_alto} />
+                <Row label="Altura al Suelo" value={especificaciones.distancia_suelo_mm} />
+                <Row label="Año Fabricación / Modelo" value={especificaciones.anio_fabricacion_modelo} />
+                <Row label="Tecnología de Iluminación" value={especificaciones.tipo_iluminacion} />
+                <Row label="Consola / Tablero" value={especificaciones.tipo_tablero} />
+                <Row label="N° Parte Fabricante" value={especificaciones.nro_parte_fabricante} />
+                <Row label="Material de Construcción" value={especificaciones.material_construccion} />
+                <Row label="Modelos Compatibles" value={especificaciones.modelos_compatibles} fullWidth={!!especificaciones.modelos_compatibles} />
+            </div>
+
+            {/* NOTAS ADICIONALES DE EQUIPAMIENTO */}
+            {especificaciones.extras_equipamiento && (
+                <div className="md:col-span-2 p-4 rounded-xl border border-zinc-800 bg-zinc-900/5">
+                    <h4 className="text-xs font-bold text-zinc-400 uppercase tracking-wider mb-2">Equipamiento Extra de Fábrica</h4>
+                    <p className="text-xs text-zinc-400 leading-relaxed bg-zinc-950 p-3 rounded-lg border border-zinc-900 font-mono whitespace-pre-wrap">
+                        {especificaciones.extras_equipamiento}
+                    </p>
+                </div>
+            )}
+        </div>
+    );
+}
+
+import { Producto } from '../../types/producto';
+
+interface Props {
+    producto: Producto;
+}
+
+export default function GeneralInfoTab({ producto }: Props) {
+    const parseNumber = (val: string | number | null | undefined) => {
+        if (!val) return 0;
+        return typeof val === 'string' ? parseFloat(val) : val;
+    };
+
+    // Usar las nuevas propiedades del controlador
+    const compra = producto.precio_compra_actual ?? 0;
+    const v_publico = producto.precio_venta_actual ?? 0;
+    const mayorista = producto.lotes?.[0]?.precio_mayorista ? parseNumber(producto.lotes[0].precio_mayorista) : 0;
+    const igv = parseNumber(producto.porcentaje_igv);
+
+    const formatMoney = (amount: number) => {
+        return new Intl.NumberFormat('es-PE', { style: 'currency', currency: 'PEN' }).format(amount);
+    };
+
+    const ganancia = v_publico - compra;
+    const margen = compra > 0 ? (ganancia / compra) * 100 : 0;
+
+    return (
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 animate-in fade-in duration-150">
+            {/* Bloque Izquierdo: Descripciones */}
+            <div className="lg:col-span-2 space-y-4">
+                <div className="p-5 rounded-xl border border-zinc-800 bg-zinc-900/10">
+                    <h3 className="text-xs font-bold uppercase tracking-wider text-zinc-500 mb-3">Descripción Detallada</h3>
+                    <p className="text-sm leading-relaxed text-zinc-300 whitespace-pre-line">
+                        {producto.descripcion_detallada || 'No se ha registrado una descripción detallada para este producto.'}
+                    </p>
+                </div>
+
+                {producto.descripcion_corta && (
+                    <div className="p-5 rounded-xl border border-zinc-800 bg-zinc-900/10">
+                        <h3 className="text-xs font-bold uppercase tracking-wider text-zinc-500 mb-3">Resumen Corto / Notas rápidas</h3>
+                        <p className="text-sm text-zinc-400">{producto.descripcion_corta}</p>
+                    </div>
+                )}
+            </div>
+
+            {/* Bloque Derecho: Costos e Impuestos */}
+            <div className="p-5 rounded-xl border border-zinc-800 bg-zinc-900/20 h-max space-y-4">
+                <h3 className="text-xs font-bold uppercase tracking-wider text-zinc-400">Análisis Financiero</h3>
+
+                <div className="grid grid-cols-2 gap-3">
+                    <div className="p-3 rounded-lg bg-zinc-900/60 border border-zinc-800/80">
+                        <span className="text-[10px] text-zinc-500 block mb-0.5">Costo Compra</span>
+                        <span className="text-sm font-mono font-bold text-zinc-200">{formatMoney(compra)}</span>
+                    </div>
+                    <div className="p-3 rounded-lg bg-zinc-900/60 border border-zinc-800/80">
+                        <span className="text-[10px] text-zinc-500 block mb-0.5">Tasa IGV</span>
+                        <span className="text-sm font-mono font-medium text-zinc-400">{igv}%</span>
+                    </div>
+                </div>
+
+                <div className="p-4 rounded-xl bg-zinc-900/80 border border-zinc-800">
+                    <span className="text-[10px] text-emerald-500 block font-semibold mb-1">Precio Venta Público (PVP)</span>
+                    <span className="text-2xl font-mono font-bold text-emerald-400">{formatMoney(v_publico)}</span>
+                </div>
+
+                {mayorista > 0 && (
+                    <div className="p-3.5 rounded-xl bg-zinc-900/80 border border-zinc-800/60">
+                        <span className="text-[10px] text-blue-400 block font-semibold mb-0.5">Precio Mayorista</span>
+                        <span className="text-base font-mono font-bold text-blue-400">{formatMoney(mayorista)}</span>
+                    </div>
+                )}
+
+                <div className="pt-3 border-t border-zinc-800 flex justify-between items-center text-xs text-zinc-400">
+                    <span>Rentabilidad estimada:</span>
+                    <span className="font-mono text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded font-bold">
+                        +{margen.toFixed(1)}%
+                    </span>
+                </div>
+            </div>
+        </div>
+    );
+}
+
+import { useState } from 'react';
+import { ChevronDown, ChevronUp } from 'lucide-react';
+
+interface Props {
+    producto: any;
+    stockMinimoAlerta: number;
+}
+
+export default function InventoryTab({ producto, stockMinimoAlerta }: Props) {
+
+    // 1. Lógica unificada para procesar el inventario según el tipo de producto
+    const getResumenSucursales = () => {
+        // CASO A: Es Vehículo (usa unidades_fisicas)
+        if (producto.es_vehiculo === 1) {
+            return (producto.unidades_fisicas || []).reduce((acc: any, unidad: any) => {
+                // Obtener sucursal desde ubicación
+                const sucursal = unidad.ubicacion?.sucursal;
+                if (!sucursal) return acc;
+
+                const id = sucursal.id;
+                if (!acc[id]) {
+                    acc[id] = {
+                        id,
+                        nombre: sucursal.nombre || `Sucursal #${id}`,
+                        disponible: 0,
+                        unidades: []
+                    };
+                }
+                if (unidad.estado_stock === 'disponible') {
+                    acc[id].disponible += 1;
+                    acc[id].unidades.push({
+                        id: unidad.id,
+                        nro_serie_chasis: unidad.nro_serie_chasis,
+                        nro_motor: unidad.nro_motor,
+                        color_nombre: unidad.color_nombre,
+                        estado_stock: unidad.estado_stock
+                    });
+                }
+                return acc;
+            }, {});
+        }
+
+        // CASO B: Es Repuesto/Artículo (usa stocks_otras_sucursales del controlador)
+        return (producto.stocks_otras_sucursales || []).reduce((acc: any, stock: any) => {
+            const id = stock.sucursal_id || stock.id;
+            acc[id] = {
+                id: id,
+                nombre: stock.sucursal_nombre,
+                disponible: stock.stock || 0,
+                unidades: []
+            };
+            return acc;
+        }, {});
+    };
+
+    const resumen = getResumenSucursales();
+    const listaSucursales = Object.values(resumen) as any[];
+
+    // 2. Cálculos para KPIs
+    const stockTotal = listaSucursales.reduce((acc, curr) => acc + curr.disponible, 0);
+    const sucursalesEnAlerta = listaSucursales.filter(s => s.disponible <= stockMinimoAlerta).length;
+
+    const [expandedSucursal, setExpandedSucursal] = useState<number | null>(null);
+
+    return (
+        <div className="space-y-6">
+            {/* KPI Cards */}
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div className="p-4 rounded-xl border border-zinc-800 bg-zinc-900/30">
+                    <span className="text-[10px] text-zinc-500">Cobertura</span>
+                    <div className="text-xs font-bold text-zinc-200">{listaSucursales.length} Almacenes</div>
+                </div>
+                <div className="p-4 rounded-xl border border-zinc-800 bg-zinc-900/30">
+                    <span className="text-[10px] text-zinc-500">Stock Disponible Total</span>
+                    <div className="text-xs font-mono font-bold text-emerald-400">{stockTotal} u.</div>
+                </div>
+                <div className="p-4 rounded-xl border border-zinc-800 bg-zinc-900/30">
+                    <span className="text-[10px] text-zinc-500">Alerta (Mín: {stockMinimoAlerta})</span>
+                    <div className={`text-xs font-bold ${sucursalesEnAlerta > 0 ? 'text-amber-400' : 'text-emerald-400'}`}>
+                        {sucursalesEnAlerta > 0 ? `${sucursalesEnAlerta} sedes en riesgo` : 'Stock Seguro ✓'}
+                    </div>
+                </div>
+            </div>
+
+            {/* Listado de Sedes */}
+            <div className="space-y-2">
+                {listaSucursales.length > 0 ? (
+                    listaSucursales.map((ps) => {
+                        const isExpanded = expandedSucursal === ps.id;
+                        const esExpandible = producto.es_vehiculo === 1 && ps.unidades?.length > 0;
+
+                        return (
+                            <div key={ps.id} className="rounded-xl border border-zinc-800 bg-zinc-950">
+                                <div
+                                    onClick={() => esExpandible && setExpandedSucursal(isExpanded ? null : ps.id)}
+                                    className={`p-4 flex items-center justify-between ${esExpandible ? 'cursor-pointer hover:bg-zinc-900/50' : ''} transition-colors`}
+                                >
+                                    <span className="text-sm font-medium text-zinc-200">{ps.nombre}</span>
+                                    <div className="flex items-center gap-4">
+                                        <span className={`text-xs font-mono font-bold ${ps.disponible <= stockMinimoAlerta ? 'text-amber-500' : 'text-emerald-400'}`}>
+                                            {ps.disponible} disp.
+                                        </span>
+                                        {esExpandible && (
+                                            isExpanded ? <ChevronUp size={16} /> : <ChevronDown size={16} />
+                                        )}
+                                    </div>
+                                </div>
+
+                                {/* Detalles de unidades: Solo si es vehículo y está expandido */}
+                                {esExpandible && isExpanded && ps.unidades.length > 0 && (
+                                    <div className="px-4 pb-4 border-t border-zinc-900 pt-3">
+                                        <h6 className="text-[10px] font-bold text-zinc-500 uppercase mb-2">Unidades Físicas (Chasis / Motor)</h6>
+                                        <div className="space-y-2">
+                                            {ps.unidades.map((u: any) => (
+                                                <div key={u.id} className="grid grid-cols-3 gap-2 bg-zinc-900/50 p-2 rounded border border-zinc-800 text-[10px]">
+                                                    <div className="truncate">
+                                                        <span className="text-zinc-500">Chasis:</span>
+                                                        <br />
+                                                        <span className="font-mono text-zinc-300">{u.nro_serie_chasis}</span>
+                                                    </div>
+                                                    <div className="truncate">
+                                                        <span className="text-zinc-500">Motor:</span>
+                                                        <br />
+                                                        <span className="font-mono text-zinc-300">{u.nro_motor}</span>
+                                                    </div>
+                                                    <div className="truncate">
+                                                        <span className="text-zinc-500">Color:</span>
+                                                        <br />
+                                                        <span className="text-zinc-300">{u.color_nombre}</span>
+                                                    </div>
+                                                </div>
+                                            ))}
+                                        </div>
+                                    </div>
+                                )}
+                            </div>
+                        );
+                    })
+                ) : (
+                    <div className="text-center py-8 text-zinc-500 text-sm">
+                        No hay información de stock disponible.
+                    </div>
+                )}
+            </div>
+        </div>
+    );
+}
+
+import { Lote } from "../../types/producto";
+
+interface Props {
+    producto: {
+        lotes?: Lote[];
+    };
+}
+
+export default function LotManageTab({ producto }: Props) {
+    const lotes = producto.lotes || [];
+
+    if (lotes.length === 0) {
+        return (
+            <div className="flex items-center justify-center p-10 text-zinc-500 border border-dashed border-zinc-800 rounded-xl">
+                No hay lotes registrados para este producto.
+            </div>
+        );
+    }
+
+    return (
+        <div className="space-y-4">
+            <h2 className="text-lg font-semibold text-white">Lotes Disponibles</h2>
+            <table className="w-full text-sm text-left text-zinc-400">
+                <thead>
+                    <tr className="border-b border-zinc-800 bg-zinc-900/50 text-zinc-200 text-xs uppercase tracking-wider">
+                        <th className="p-3">Número Lote</th>
+                        <th className="p-3">Fabricación</th>
+                        <th className="p-3 text-center">Cant. Inicial (OC)</th>
+                        <th className="p-3 text-center">Reservados</th>
+                        <th className="p-3 text-center">Vendidos</th>
+                        <th className="p-3 text-center">Transito</th>
+                        <th className="p-3 text-right">Stock Almacén</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {lotes.map((lote) => (
+                        <tr key={lote.id} className="border-b border-zinc-800/50">
+                            {/* Código de lote */}
+                            <td className="p-3 font-mono font-medium text-zinc-300">
+                                {lote.numero_lote}
+                            </td>
+
+                            {/* Fecha de Fabricación */}
+                            <td className="p-3 text-zinc-400">
+                                {lote.fecha_fabricacion || 'No registrada'}
+                            </td>
+
+                            <td className="p-2 text-center text-emerald-500">{lote.cantidad_inicial}</td>
+                            <td className="p-2 text-center text-amber-500">{lote.stock_reservado}</td>
+                            <td className="p-2 text-center text-amber-500">{lote.cantidad_vendida}</td>
+                            <td className="p-2 text-center text-amber-500">{lote.stock_en_transito}</td>
+                            <td className="p-2 text-right text-white font-bold">{lote.stock_actual}</td>
+                        </tr>
+                    ))}
+                </tbody>
+            </table>
+        </div>
+    );
+}

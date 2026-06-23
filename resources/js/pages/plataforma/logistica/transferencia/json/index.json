@@ -1,0 +1,966 @@
+{
+    "transferencia": [
+        {
+            "id": 9,
+            "codigo_transferencia": "TRF-2026-00005",
+            "sucursal_con_stock_id": 1,
+            "sucursal_sin_stock_id": 2,
+            "sucursal_solicitante_id": null,
+            "estado": "cargado",
+            "fecha_cargado": "2026-05-30 10:00:00",
+            "fecha_envio": null,
+            "fecha_recepcion": null,
+            "motivo": "venta",
+            "tipo_solicitud": "ENVIO",
+            "solicitado_por": null,
+            "aprobado_por": null,
+            "cargado_por": 1,
+            "enviado_por": null,
+            "recibido_por": null,
+            "fecha_solicitud": null,
+            "fecha_aprobacion": null,
+            "fecha_requerida": null,
+            "motivo_rechazo": null,
+            "observaciones": "URGENTE: Unidad Honda XR150 cargada para envío a Piura por venta de fin de semana",
+            "created_by": 1,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-29T20:20:00.000000Z",
+            "updated_at": "2026-05-30T15:00:00.000000Z",
+            "deleted_at": null,
+            "sucursal_con_stock": {
+                "id": 1,
+                "codigo": "CJM-LIM-01",
+                "ruc": "20521394183",
+                "nombre": "CJ MOTOS - CASA CENTRAL",
+                "direccion": "Av. Javier Prado Este 1840",
+                "email_contacto": "cj.motos@cjmotos.com",
+                "ciudad": "Lima"
+            },
+            "sucursal_sin_stock": {
+                "id": 2,
+                "codigo": "CJM-PIU-01",
+                "ruc": "20567890124",
+                "nombre": "CJ MOTOS - PIURA",
+                "direccion": "Av. Los Ficus 123, Piura",
+                "email_contacto": "cjmotos.piura@cjmotos.com",
+                "ciudad": "Piura"
+            },
+            "sucursal_solicitante": null,
+            "solicitante": null,
+            "aprobador": null,
+            "detalle_transferencia": [
+                {
+                    "id": 14,
+                    "transferencia_id": 9,
+                    "contenedor_lpn_id": 5,
+                    "producto_id": 4,
+                    "lote_id": 2,
+                    "unidad_fisica_id": 21,
+                    "cantidad": 1,
+                    "created_by": 4,
+                    "updated_by": null,
+                    "deleted_by": null,
+                    "created_at": "2026-06-08T13:37:37.000000Z",
+                    "updated_at": "2026-06-08T13:37:37.000000Z",
+                    "deleted_at": null,
+                    "producto": {
+                        "id": 4,
+                        "codigo_sku": "MOT-001",
+                        "codigo_barras": "MOT-HONDA-150",
+                        "nombre": "HONDA XR 150L"
+                    },
+                    "lote": {
+                        "id": 2,
+                        "numero_lote": "LOTE-HONDA-002"
+                    },
+                    "unidad_fisica": {
+                        "id": 21,
+                        "nro_serie_chasis": "93HXR150L7M1002321",
+                        "nro_motor": "XR150LE-9023421"
+                    },
+                    "contenedor_lpn": {
+                        "id": 5,
+                        "codigo_lpn": "LPNLIM01000000005"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 8,
+            "codigo_transferencia": "SOL-2026-00004",
+            "sucursal_con_stock_id": 1,
+            "sucursal_sin_stock_id": 3,
+            "sucursal_solicitante_id": 3,
+            "estado": "pendiente",
+            "fecha_cargado": null,
+            "fecha_envio": null,
+            "fecha_recepcion": null,
+            "motivo": "reposicion",
+            "tipo_solicitud": "SOLICITUD",
+            "solicitado_por": 3,
+            "aprobado_por": null,
+            "cargado_por": null,
+            "enviado_por": null,
+            "recibido_por": null,
+            "fecha_solicitud": "2026-05-28 09:45:00",
+            "fecha_aprobacion": null,
+            "fecha_requerida": "2026-06-05",
+            "motivo_rechazo": null,
+            "observaciones": "Solicitud de aceites y filtros para mantenimiento programado",
+            "created_by": 3,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-28T14:45:00.000000Z",
+            "updated_at": "2026-05-28T14:45:00.000000Z",
+            "deleted_at": null,
+            "sucursal_con_stock": {
+                "id": 1,
+                "codigo": "CJM-LIM-01",
+                "ruc": "20521394183",
+                "nombre": "CJ MOTOS - CASA CENTRAL",
+                "direccion": "Av. Javier Prado Este 1840",
+                "email_contacto": "cj.motos@cjmotos.com",
+                "ciudad": "Lima"
+            },
+            "sucursal_sin_stock": {
+                "id": 3,
+                "codigo": "CJM-CHI-01",
+                "ruc": "20567890128",
+                "nombre": "CJ MOTOS - CHICLAYO",
+                "direccion": "Av. Los Ficus 123, Chiclayo",
+                "email_contacto": "cjmotos.chiclayo@cjmotos.com",
+                "ciudad": "Chiclayo"
+            },
+            "sucursal_solicitante": {
+                "id": 3,
+                "codigo": "CJM-CHI-01",
+                "ruc": "20567890128",
+                "nombre": "CJ MOTOS - CHICLAYO",
+                "direccion": "Av. Los Ficus 123, Chiclayo",
+                "email_contacto": "cjmotos.chiclayo@cjmotos.com",
+                "ciudad": "Chiclayo"
+            },
+            "solicitante": {
+                "id": 3,
+                "nombres": "Luis",
+                "apellidos": "Ramirez Soto",
+                "username": "LRAMIREZ1"
+            },
+            "aprobador": null,
+            "detalle_transferencia": [
+                {
+                    "id": 12,
+                    "transferencia_id": 8,
+                    "contenedor_lpn_id": null,
+                    "producto_id": 1,
+                    "lote_id": null,
+                    "unidad_fisica_id": null,
+                    "cantidad": 100,
+                    "created_by": 3,
+                    "updated_by": null,
+                    "deleted_by": null,
+                    "created_at": "2026-06-08T13:37:37.000000Z",
+                    "updated_at": "2026-06-08T13:37:37.000000Z",
+                    "deleted_at": null,
+                    "producto": {
+                        "id": 1,
+                        "codigo_sku": "LUBRI-001",
+                        "codigo_barras": "LUBRI-10W40S-MOT",
+                        "nombre": "ACEITE MOTUL 7100 10W-40 4T"
+                    },
+                    "lote": null,
+                    "unidad_fisica": null,
+                    "contenedor_lpn": null
+                },
+                {
+                    "id": 13,
+                    "transferencia_id": 8,
+                    "contenedor_lpn_id": null,
+                    "producto_id": 3,
+                    "lote_id": 9,
+                    "unidad_fisica_id": null,
+                    "cantidad": 50,
+                    "created_by": 3,
+                    "updated_by": null,
+                    "deleted_by": null,
+                    "created_at": "2026-06-08T13:37:37.000000Z",
+                    "updated_at": "2026-06-08T13:37:37.000000Z",
+                    "deleted_at": null,
+                    "producto": {
+                        "id": 3,
+                        "codigo_sku": "FIL-001",
+                        "codigo_barras": "FIL-HONDA-AIRE",
+                        "nombre": "FILTRO DE AIRE HONDA"
+                    },
+                    "lote": {
+                        "id": 9,
+                        "numero_lote": "LOTE-FILTRO-001"
+                    },
+                    "unidad_fisica": null,
+                    "contenedor_lpn": null
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "codigo_transferencia": "TRF-2026-00004",
+            "sucursal_con_stock_id": 2,
+            "sucursal_sin_stock_id": 1,
+            "sucursal_solicitante_id": null,
+            "estado": "pendiente",
+            "fecha_cargado": null,
+            "fecha_envio": null,
+            "fecha_recepcion": null,
+            "motivo": "devolucion",
+            "tipo_solicitud": "ENVIO",
+            "solicitado_por": null,
+            "aprobado_por": null,
+            "cargado_por": null,
+            "enviado_por": null,
+            "recibido_por": null,
+            "fecha_solicitud": null,
+            "fecha_aprobacion": null,
+            "fecha_requerida": null,
+            "motivo_rechazo": null,
+            "observaciones": "Devolución de 1 unidad Honda XR150 por defecto de fábrica",
+            "created_by": 4,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-25T21:20:00.000000Z",
+            "updated_at": "2026-05-25T21:20:00.000000Z",
+            "deleted_at": null,
+            "sucursal_con_stock": {
+                "id": 2,
+                "codigo": "CJM-PIU-01",
+                "ruc": "20567890124",
+                "nombre": "CJ MOTOS - PIURA",
+                "direccion": "Av. Los Ficus 123, Piura",
+                "email_contacto": "cjmotos.piura@cjmotos.com",
+                "ciudad": "Piura"
+            },
+            "sucursal_sin_stock": {
+                "id": 1,
+                "codigo": "CJM-LIM-01",
+                "ruc": "20521394183",
+                "nombre": "CJ MOTOS - CASA CENTRAL",
+                "direccion": "Av. Javier Prado Este 1840",
+                "email_contacto": "cj.motos@cjmotos.com",
+                "ciudad": "Lima"
+            },
+            "sucursal_solicitante": null,
+            "solicitante": null,
+            "aprobador": null,
+            "detalle_transferencia": [
+                {
+                    "id": 7,
+                    "transferencia_id": 4,
+                    "contenedor_lpn_id": null,
+                    "producto_id": 4,
+                    "lote_id": 1,
+                    "unidad_fisica_id": 5,
+                    "cantidad": 1,
+                    "created_by": 4,
+                    "updated_by": null,
+                    "deleted_by": null,
+                    "created_at": "2026-06-08T13:37:37.000000Z",
+                    "updated_at": "2026-06-08T13:37:37.000000Z",
+                    "deleted_at": null,
+                    "producto": {
+                        "id": 4,
+                        "codigo_sku": "MOT-001",
+                        "codigo_barras": "MOT-HONDA-150",
+                        "nombre": "HONDA XR 150L"
+                    },
+                    "lote": {
+                        "id": 1,
+                        "numero_lote": "LOTE-HONDA-001"
+                    },
+                    "unidad_fisica": {
+                        "id": 5,
+                        "nro_serie_chasis": "93HXR150L7M1002305",
+                        "nro_motor": "XR150LE-9023405"
+                    },
+                    "contenedor_lpn": null
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "codigo_transferencia": "TRF-2026-00003",
+            "sucursal_con_stock_id": 1,
+            "sucursal_sin_stock_id": 2,
+            "sucursal_solicitante_id": null,
+            "estado": "en_picking",
+            "fecha_cargado": null,
+            "fecha_envio": null,
+            "fecha_recepcion": null,
+            "motivo": "reposicion",
+            "tipo_solicitud": "ENVIO",
+            "solicitado_por": null,
+            "aprobado_por": null,
+            "cargado_por": null,
+            "enviado_por": null,
+            "recibido_por": null,
+            "fecha_solicitud": null,
+            "fecha_aprobacion": null,
+            "fecha_requerida": null,
+            "motivo_rechazo": null,
+            "observaciones": "Preparando 5 unidades KTM Duke 250 para traslado a Piura",
+            "created_by": 1,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-20T16:00:00.000000Z",
+            "updated_at": "2026-05-20T19:30:00.000000Z",
+            "deleted_at": null,
+            "sucursal_con_stock": {
+                "id": 1,
+                "codigo": "CJM-LIM-01",
+                "ruc": "20521394183",
+                "nombre": "CJ MOTOS - CASA CENTRAL",
+                "direccion": "Av. Javier Prado Este 1840",
+                "email_contacto": "cj.motos@cjmotos.com",
+                "ciudad": "Lima"
+            },
+            "sucursal_sin_stock": {
+                "id": 2,
+                "codigo": "CJM-PIU-01",
+                "ruc": "20567890124",
+                "nombre": "CJ MOTOS - PIURA",
+                "direccion": "Av. Los Ficus 123, Piura",
+                "email_contacto": "cjmotos.piura@cjmotos.com",
+                "ciudad": "Piura"
+            },
+            "sucursal_solicitante": null,
+            "solicitante": null,
+            "aprobador": null,
+            "detalle_transferencia": [
+                {
+                    "id": 6,
+                    "transferencia_id": 3,
+                    "contenedor_lpn_id": null,
+                    "producto_id": 6,
+                    "lote_id": 10,
+                    "unidad_fisica_id": null,
+                    "cantidad": 5,
+                    "created_by": 1,
+                    "updated_by": null,
+                    "deleted_by": null,
+                    "created_at": "2026-06-08T13:37:37.000000Z",
+                    "updated_at": "2026-06-08T13:37:37.000000Z",
+                    "deleted_at": null,
+                    "producto": {
+                        "id": 6,
+                        "codigo_sku": "MOT-003",
+                        "codigo_barras": "MOT-KTM-250",
+                        "nombre": "KTM DUKE 250"
+                    },
+                    "lote": {
+                        "id": 10,
+                        "numero_lote": "LOTE-KTM-001"
+                    },
+                    "unidad_fisica": null,
+                    "contenedor_lpn": null
+                }
+            ]
+        },
+        {
+            "id": 7,
+            "codigo_transferencia": "SOL-2026-00003",
+            "sucursal_con_stock_id": 1,
+            "sucursal_sin_stock_id": 2,
+            "sucursal_solicitante_id": 2,
+            "estado": "cancelado",
+            "fecha_cargado": null,
+            "fecha_envio": null,
+            "fecha_recepcion": null,
+            "motivo": "reposicion",
+            "tipo_solicitud": "SOLICITUD",
+            "solicitado_por": 4,
+            "aprobado_por": 1,
+            "cargado_por": null,
+            "enviado_por": null,
+            "recibido_por": null,
+            "fecha_solicitud": "2026-05-18 11:00:00",
+            "fecha_aprobacion": "2026-05-19 08:30:00",
+            "fecha_requerida": "2026-05-25",
+            "motivo_rechazo": "No hay stock disponible de los productos solicitados en almacén central. Se espera nueva importación en 15 días.",
+            "observaciones": "Solicitud de 10 unidades KTM Duke 250",
+            "created_by": 4,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-18T16:00:00.000000Z",
+            "updated_at": "2026-05-19T13:30:00.000000Z",
+            "deleted_at": null,
+            "sucursal_con_stock": {
+                "id": 1,
+                "codigo": "CJM-LIM-01",
+                "ruc": "20521394183",
+                "nombre": "CJ MOTOS - CASA CENTRAL",
+                "direccion": "Av. Javier Prado Este 1840",
+                "email_contacto": "cj.motos@cjmotos.com",
+                "ciudad": "Lima"
+            },
+            "sucursal_sin_stock": {
+                "id": 2,
+                "codigo": "CJM-PIU-01",
+                "ruc": "20567890124",
+                "nombre": "CJ MOTOS - PIURA",
+                "direccion": "Av. Los Ficus 123, Piura",
+                "email_contacto": "cjmotos.piura@cjmotos.com",
+                "ciudad": "Piura"
+            },
+            "sucursal_solicitante": {
+                "id": 2,
+                "codigo": "CJM-PIU-01",
+                "ruc": "20567890124",
+                "nombre": "CJ MOTOS - PIURA",
+                "direccion": "Av. Los Ficus 123, Piura",
+                "email_contacto": "cjmotos.piura@cjmotos.com",
+                "ciudad": "Piura"
+            },
+            "solicitante": {
+                "id": 4,
+                "nombres": "Maria",
+                "apellidos": "Gonzales Perez",
+                "username": "MGONZALES"
+            },
+            "aprobador": {
+                "id": 1,
+                "nombres": "Cristhian",
+                "apellidos": "Infante Bure",
+                "username": "CINFANTE"
+            },
+            "detalle_transferencia": []
+        },
+        {
+            "id": 6,
+            "codigo_transferencia": "SOL-2026-00002",
+            "sucursal_con_stock_id": 1,
+            "sucursal_sin_stock_id": 3,
+            "sucursal_solicitante_id": 3,
+            "estado": "en_ruta",
+            "fecha_cargado": "2026-05-14 16:00:00",
+            "fecha_envio": "2026-05-15 08:00:00",
+            "fecha_recepcion": null,
+            "motivo": "venta",
+            "tipo_solicitud": "SOLICITUD",
+            "solicitado_por": 3,
+            "aprobado_por": 1,
+            "cargado_por": 1,
+            "enviado_por": 1,
+            "recibido_por": null,
+            "fecha_solicitud": "2026-05-12 14:30:00",
+            "fecha_aprobacion": "2026-05-13 09:00:00",
+            "fecha_requerida": "2026-05-18",
+            "motivo_rechazo": null,
+            "observaciones": "Solicitud de 2 unidades Yamaha MT15 para cliente que reservó",
+            "created_by": 3,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-12T19:30:00.000000Z",
+            "updated_at": "2026-05-15T13:00:00.000000Z",
+            "deleted_at": null,
+            "sucursal_con_stock": {
+                "id": 1,
+                "codigo": "CJM-LIM-01",
+                "ruc": "20521394183",
+                "nombre": "CJ MOTOS - CASA CENTRAL",
+                "direccion": "Av. Javier Prado Este 1840",
+                "email_contacto": "cj.motos@cjmotos.com",
+                "ciudad": "Lima"
+            },
+            "sucursal_sin_stock": {
+                "id": 3,
+                "codigo": "CJM-CHI-01",
+                "ruc": "20567890128",
+                "nombre": "CJ MOTOS - CHICLAYO",
+                "direccion": "Av. Los Ficus 123, Chiclayo",
+                "email_contacto": "cjmotos.chiclayo@cjmotos.com",
+                "ciudad": "Chiclayo"
+            },
+            "sucursal_solicitante": {
+                "id": 3,
+                "codigo": "CJM-CHI-01",
+                "ruc": "20567890128",
+                "nombre": "CJ MOTOS - CHICLAYO",
+                "direccion": "Av. Los Ficus 123, Chiclayo",
+                "email_contacto": "cjmotos.chiclayo@cjmotos.com",
+                "ciudad": "Chiclayo"
+            },
+            "solicitante": {
+                "id": 3,
+                "nombres": "Luis",
+                "apellidos": "Ramirez Soto",
+                "username": "LRAMIREZ1"
+            },
+            "aprobador": {
+                "id": 1,
+                "nombres": "Cristhian",
+                "apellidos": "Infante Bure",
+                "username": "CINFANTE"
+            },
+            "detalle_transferencia": [
+                {
+                    "id": 10,
+                    "transferencia_id": 6,
+                    "contenedor_lpn_id": null,
+                    "producto_id": 5,
+                    "lote_id": 3,
+                    "unidad_fisica_id": 46,
+                    "cantidad": 1,
+                    "created_by": 3,
+                    "updated_by": null,
+                    "deleted_by": null,
+                    "created_at": "2026-06-08T13:37:37.000000Z",
+                    "updated_at": "2026-06-08T13:37:37.000000Z",
+                    "deleted_at": null,
+                    "producto": {
+                        "id": 5,
+                        "codigo_sku": "MOT-002",
+                        "codigo_barras": "MOT-YAMAHA-150",
+                        "nombre": "YAMAHA MT 15"
+                    },
+                    "lote": {
+                        "id": 3,
+                        "numero_lote": "LOTE-YAMAHA-001"
+                    },
+                    "unidad_fisica": {
+                        "id": 46,
+                        "nro_serie_chasis": "93YMT15XX8M500101",
+                        "nro_motor": "G3L2E-0145201"
+                    },
+                    "contenedor_lpn": null
+                },
+                {
+                    "id": 11,
+                    "transferencia_id": 6,
+                    "contenedor_lpn_id": null,
+                    "producto_id": 5,
+                    "lote_id": 3,
+                    "unidad_fisica_id": 47,
+                    "cantidad": 1,
+                    "created_by": 3,
+                    "updated_by": null,
+                    "deleted_by": null,
+                    "created_at": "2026-06-08T13:37:37.000000Z",
+                    "updated_at": "2026-06-08T13:37:37.000000Z",
+                    "deleted_at": null,
+                    "producto": {
+                        "id": 5,
+                        "codigo_sku": "MOT-002",
+                        "codigo_barras": "MOT-YAMAHA-150",
+                        "nombre": "YAMAHA MT 15"
+                    },
+                    "lote": {
+                        "id": 3,
+                        "numero_lote": "LOTE-YAMAHA-001"
+                    },
+                    "unidad_fisica": {
+                        "id": 47,
+                        "nro_serie_chasis": "93YMT15XX8M500102",
+                        "nro_motor": "G3L2E-0145202"
+                    },
+                    "contenedor_lpn": null
+                }
+            ]
+        },
+        {
+            "id": 5,
+            "codigo_transferencia": "SOL-2026-00001",
+            "sucursal_con_stock_id": 1,
+            "sucursal_sin_stock_id": 2,
+            "sucursal_solicitante_id": 2,
+            "estado": "en_picking",
+            "fecha_cargado": null,
+            "fecha_envio": null,
+            "fecha_recepcion": null,
+            "motivo": "reposicion",
+            "tipo_solicitud": "SOLICITUD",
+            "solicitado_por": 4,
+            "aprobado_por": 1,
+            "cargado_por": null,
+            "enviado_por": null,
+            "recibido_por": null,
+            "fecha_solicitud": "2026-05-10 09:15:00",
+            "fecha_aprobacion": "2026-05-11 10:00:00",
+            "fecha_requerida": "2026-05-20",
+            "motivo_rechazo": null,
+            "observaciones": "Solicitud urgente de repuestos para mantenimiento de flota",
+            "created_by": 4,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-10T14:15:00.000000Z",
+            "updated_at": "2026-05-11T15:00:00.000000Z",
+            "deleted_at": null,
+            "sucursal_con_stock": {
+                "id": 1,
+                "codigo": "CJM-LIM-01",
+                "ruc": "20521394183",
+                "nombre": "CJ MOTOS - CASA CENTRAL",
+                "direccion": "Av. Javier Prado Este 1840",
+                "email_contacto": "cj.motos@cjmotos.com",
+                "ciudad": "Lima"
+            },
+            "sucursal_sin_stock": {
+                "id": 2,
+                "codigo": "CJM-PIU-01",
+                "ruc": "20567890124",
+                "nombre": "CJ MOTOS - PIURA",
+                "direccion": "Av. Los Ficus 123, Piura",
+                "email_contacto": "cjmotos.piura@cjmotos.com",
+                "ciudad": "Piura"
+            },
+            "sucursal_solicitante": {
+                "id": 2,
+                "codigo": "CJM-PIU-01",
+                "ruc": "20567890124",
+                "nombre": "CJ MOTOS - PIURA",
+                "direccion": "Av. Los Ficus 123, Piura",
+                "email_contacto": "cjmotos.piura@cjmotos.com",
+                "ciudad": "Piura"
+            },
+            "solicitante": {
+                "id": 4,
+                "nombres": "Maria",
+                "apellidos": "Gonzales Perez",
+                "username": "MGONZALES"
+            },
+            "aprobador": {
+                "id": 1,
+                "nombres": "Cristhian",
+                "apellidos": "Infante Bure",
+                "username": "CINFANTE"
+            },
+            "detalle_transferencia": [
+                {
+                    "id": 8,
+                    "transferencia_id": 5,
+                    "contenedor_lpn_id": null,
+                    "producto_id": 1,
+                    "lote_id": null,
+                    "unidad_fisica_id": null,
+                    "cantidad": 50,
+                    "created_by": 4,
+                    "updated_by": null,
+                    "deleted_by": null,
+                    "created_at": "2026-06-08T13:37:37.000000Z",
+                    "updated_at": "2026-06-08T13:37:37.000000Z",
+                    "deleted_at": null,
+                    "producto": {
+                        "id": 1,
+                        "codigo_sku": "LUBRI-001",
+                        "codigo_barras": "LUBRI-10W40S-MOT",
+                        "nombre": "ACEITE MOTUL 7100 10W-40 4T"
+                    },
+                    "lote": null,
+                    "unidad_fisica": null,
+                    "contenedor_lpn": null
+                },
+                {
+                    "id": 9,
+                    "transferencia_id": 5,
+                    "contenedor_lpn_id": null,
+                    "producto_id": 3,
+                    "lote_id": 9,
+                    "unidad_fisica_id": null,
+                    "cantidad": 30,
+                    "created_by": 4,
+                    "updated_by": null,
+                    "deleted_by": null,
+                    "created_at": "2026-06-08T13:37:37.000000Z",
+                    "updated_at": "2026-06-08T13:37:37.000000Z",
+                    "deleted_at": null,
+                    "producto": {
+                        "id": 3,
+                        "codigo_sku": "FIL-001",
+                        "codigo_barras": "FIL-HONDA-AIRE",
+                        "nombre": "FILTRO DE AIRE HONDA"
+                    },
+                    "lote": {
+                        "id": 9,
+                        "numero_lote": "LOTE-FILTRO-001"
+                    },
+                    "unidad_fisica": null,
+                    "contenedor_lpn": null
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "codigo_transferencia": "TRF-2025-00002",
+            "sucursal_con_stock_id": 1,
+            "sucursal_sin_stock_id": 3,
+            "sucursal_solicitante_id": null,
+            "estado": "en_ruta",
+            "fecha_cargado": "2025-05-31 15:00:00",
+            "fecha_envio": "2025-06-01 09:30:00",
+            "fecha_recepcion": null,
+            "motivo": "venta",
+            "tipo_solicitud": "ENVIO",
+            "solicitado_por": null,
+            "aprobado_por": null,
+            "cargado_por": 1,
+            "enviado_por": 1,
+            "recibido_por": null,
+            "fecha_solicitud": null,
+            "fecha_aprobacion": null,
+            "fecha_requerida": null,
+            "motivo_rechazo": null,
+            "observaciones": "Transferencia de 3 unidades Yamaha MT15 para cliente reservado",
+            "created_by": 1,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2025-05-28T20:00:00.000000Z",
+            "updated_at": "2025-06-01T14:30:00.000000Z",
+            "deleted_at": null,
+            "sucursal_con_stock": {
+                "id": 1,
+                "codigo": "CJM-LIM-01",
+                "ruc": "20521394183",
+                "nombre": "CJ MOTOS - CASA CENTRAL",
+                "direccion": "Av. Javier Prado Este 1840",
+                "email_contacto": "cj.motos@cjmotos.com",
+                "ciudad": "Lima"
+            },
+            "sucursal_sin_stock": {
+                "id": 3,
+                "codigo": "CJM-CHI-01",
+                "ruc": "20567890128",
+                "nombre": "CJ MOTOS - CHICLAYO",
+                "direccion": "Av. Los Ficus 123, Chiclayo",
+                "email_contacto": "cjmotos.chiclayo@cjmotos.com",
+                "ciudad": "Chiclayo"
+            },
+            "sucursal_solicitante": null,
+            "solicitante": null,
+            "aprobador": null,
+            "detalle_transferencia": [
+                {
+                    "id": 3,
+                    "transferencia_id": 2,
+                    "contenedor_lpn_id": 7,
+                    "producto_id": 5,
+                    "lote_id": 3,
+                    "unidad_fisica_id": 46,
+                    "cantidad": 1,
+                    "created_by": 1,
+                    "updated_by": null,
+                    "deleted_by": null,
+                    "created_at": "2026-06-08T13:37:37.000000Z",
+                    "updated_at": "2026-06-08T13:37:37.000000Z",
+                    "deleted_at": null,
+                    "producto": {
+                        "id": 5,
+                        "codigo_sku": "MOT-002",
+                        "codigo_barras": "MOT-YAMAHA-150",
+                        "nombre": "YAMAHA MT 15"
+                    },
+                    "lote": {
+                        "id": 3,
+                        "numero_lote": "LOTE-YAMAHA-001"
+                    },
+                    "unidad_fisica": {
+                        "id": 46,
+                        "nro_serie_chasis": "93YMT15XX8M500101",
+                        "nro_motor": "G3L2E-0145201"
+                    },
+                    "contenedor_lpn": {
+                        "id": 7,
+                        "codigo_lpn": "CTNLIM01000000002"
+                    }
+                },
+                {
+                    "id": 4,
+                    "transferencia_id": 2,
+                    "contenedor_lpn_id": 7,
+                    "producto_id": 5,
+                    "lote_id": 3,
+                    "unidad_fisica_id": 47,
+                    "cantidad": 1,
+                    "created_by": 1,
+                    "updated_by": null,
+                    "deleted_by": null,
+                    "created_at": "2026-06-08T13:37:37.000000Z",
+                    "updated_at": "2026-06-08T13:37:37.000000Z",
+                    "deleted_at": null,
+                    "producto": {
+                        "id": 5,
+                        "codigo_sku": "MOT-002",
+                        "codigo_barras": "MOT-YAMAHA-150",
+                        "nombre": "YAMAHA MT 15"
+                    },
+                    "lote": {
+                        "id": 3,
+                        "numero_lote": "LOTE-YAMAHA-001"
+                    },
+                    "unidad_fisica": {
+                        "id": 47,
+                        "nro_serie_chasis": "93YMT15XX8M500102",
+                        "nro_motor": "G3L2E-0145202"
+                    },
+                    "contenedor_lpn": {
+                        "id": 7,
+                        "codigo_lpn": "CTNLIM01000000002"
+                    }
+                },
+                {
+                    "id": 5,
+                    "transferencia_id": 2,
+                    "contenedor_lpn_id": 7,
+                    "producto_id": 5,
+                    "lote_id": 3,
+                    "unidad_fisica_id": 48,
+                    "cantidad": 1,
+                    "created_by": 1,
+                    "updated_by": null,
+                    "deleted_by": null,
+                    "created_at": "2026-06-08T13:37:37.000000Z",
+                    "updated_at": "2026-06-08T13:37:37.000000Z",
+                    "deleted_at": null,
+                    "producto": {
+                        "id": 5,
+                        "codigo_sku": "MOT-002",
+                        "codigo_barras": "MOT-YAMAHA-150",
+                        "nombre": "YAMAHA MT 15"
+                    },
+                    "lote": {
+                        "id": 3,
+                        "numero_lote": "LOTE-YAMAHA-001"
+                    },
+                    "unidad_fisica": {
+                        "id": 48,
+                        "nro_serie_chasis": "93YMT15XX8M500103",
+                        "nro_motor": "G3L2E-0145203"
+                    },
+                    "contenedor_lpn": {
+                        "id": 7,
+                        "codigo_lpn": "CTNLIM01000000002"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 1,
+            "codigo_transferencia": "TRF-2025-00001",
+            "sucursal_con_stock_id": 1,
+            "sucursal_sin_stock_id": 2,
+            "sucursal_solicitante_id": null,
+            "estado": "recibido",
+            "fecha_cargado": "2025-04-28 09:00:00",
+            "fecha_envio": "2025-04-28 10:00:00",
+            "fecha_recepcion": "2025-05-03 14:30:00",
+            "motivo": "reposicion",
+            "tipo_solicitud": "ENVIO",
+            "solicitado_por": null,
+            "aprobado_por": null,
+            "cargado_por": 1,
+            "enviado_por": 1,
+            "recibido_por": 4,
+            "fecha_solicitud": null,
+            "fecha_aprobacion": null,
+            "fecha_requerida": null,
+            "motivo_rechazo": null,
+            "observaciones": "Transferencia de 2 unidades Honda XR150 para stock Piura",
+            "created_by": 1,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2025-04-25T14:00:00.000000Z",
+            "updated_at": "2025-05-03T19:30:00.000000Z",
+            "deleted_at": null,
+            "sucursal_con_stock": {
+                "id": 1,
+                "codigo": "CJM-LIM-01",
+                "ruc": "20521394183",
+                "nombre": "CJ MOTOS - CASA CENTRAL",
+                "direccion": "Av. Javier Prado Este 1840",
+                "email_contacto": "cj.motos@cjmotos.com",
+                "ciudad": "Lima"
+            },
+            "sucursal_sin_stock": {
+                "id": 2,
+                "codigo": "CJM-PIU-01",
+                "ruc": "20567890124",
+                "nombre": "CJ MOTOS - PIURA",
+                "direccion": "Av. Los Ficus 123, Piura",
+                "email_contacto": "cjmotos.piura@cjmotos.com",
+                "ciudad": "Piura"
+            },
+            "sucursal_solicitante": null,
+            "solicitante": null,
+            "aprobador": null,
+            "detalle_transferencia": [
+                {
+                    "id": 1,
+                    "transferencia_id": 1,
+                    "contenedor_lpn_id": 1,
+                    "producto_id": 4,
+                    "lote_id": 1,
+                    "unidad_fisica_id": 1,
+                    "cantidad": 1,
+                    "created_by": 1,
+                    "updated_by": null,
+                    "deleted_by": null,
+                    "created_at": "2026-06-08T13:37:37.000000Z",
+                    "updated_at": "2026-06-08T13:37:37.000000Z",
+                    "deleted_at": null,
+                    "producto": {
+                        "id": 4,
+                        "codigo_sku": "MOT-001",
+                        "codigo_barras": "MOT-HONDA-150",
+                        "nombre": "HONDA XR 150L"
+                    },
+                    "lote": {
+                        "id": 1,
+                        "numero_lote": "LOTE-HONDA-001"
+                    },
+                    "unidad_fisica": {
+                        "id": 1,
+                        "nro_serie_chasis": "93HXR150L7M1002301",
+                        "nro_motor": "XR150LE-9023401"
+                    },
+                    "contenedor_lpn": {
+                        "id": 1,
+                        "codigo_lpn": "LPNLIM01000000001"
+                    }
+                },
+                {
+                    "id": 2,
+                    "transferencia_id": 1,
+                    "contenedor_lpn_id": 1,
+                    "producto_id": 4,
+                    "lote_id": 1,
+                    "unidad_fisica_id": 2,
+                    "cantidad": 1,
+                    "created_by": 1,
+                    "updated_by": null,
+                    "deleted_by": null,
+                    "created_at": "2026-06-08T13:37:37.000000Z",
+                    "updated_at": "2026-06-08T13:37:37.000000Z",
+                    "deleted_at": null,
+                    "producto": {
+                        "id": 4,
+                        "codigo_sku": "MOT-001",
+                        "codigo_barras": "MOT-HONDA-150",
+                        "nombre": "HONDA XR 150L"
+                    },
+                    "lote": {
+                        "id": 1,
+                        "numero_lote": "LOTE-HONDA-001"
+                    },
+                    "unidad_fisica": {
+                        "id": 2,
+                        "nro_serie_chasis": "93HXR150L7M1002302",
+                        "nro_motor": "XR150LE-9023402"
+                    },
+                    "contenedor_lpn": {
+                        "id": 1,
+                        "codigo_lpn": "LPNLIM01000000001"
+                    }
+                }
+            ]
+        }
+    ],
+    "user_sucursal_id": 1,
+    "can_view_all": true
+}

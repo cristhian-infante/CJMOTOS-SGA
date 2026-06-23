@@ -1,0 +1,291 @@
+{
+    "id": 1,
+    "numero_orden": "OC-2025-01-01",
+    "tipo_compra": "internacional",
+    "proveedor_id": 2,
+    "sucursal_destino_id": 1,
+    "incoterm": "FOB",
+    "lugar_incoterm": "Shanghai, China",
+    "nro_dua": "DUA-2025-00001",
+    "nro_bl": "BL-HONDA-001",
+    "moneda": "USD",
+    "tipo_cambio": "3.5000",
+    "impuestos": "24700.00",
+    "gastos_envio": "10000.00",
+    "seguro": "1500.00",
+    "gastos_aduana": "2000.00",
+    "total": "190000.00",
+    "estado": "recibido",
+    "estado_pago": "pagado",
+    "fecha_compra": "2025-01-15 10:00:00",
+    "fecha_llegada_estimada": "2025-02-28 00:00:00",
+    "fecha_llegada_real": "2025-02-25 14:30:00",
+    "metodo_pago_id": 2,
+    "observaciones": "Importaci\u00f3n de motos Honda XR150 para stock inicial",
+    "motivo_cancelacion_id": null,
+    "created_by": 1,
+    "updated_by": null,
+    "deleted_by": null,
+    "created_at": "2026-05-29T19:48:18.000000Z",
+    "updated_at": "2026-05-29T19:48:18.000000Z",
+    "deleted_at": null,
+    "proveedor": {
+        "id": 2,
+        "ruc": "20345678901",
+        "razon_social": "CHINA MOTORPARTS INTERNATIONAL LTD",
+        "correo": "ventas@chinamotorparts.com",
+        "telefono": "+86 13800138000",
+        "direccion": "No. 888, Longhua Road, Shanghai, China",
+        "web": "www.chinamotorparts.com"
+    },
+    "sucursal_destino": {
+        "id": 1,
+        "nombre": "CJ MOTOS - CASA CENTRAL",
+        "ruc": "20521394183",
+        "direccion": "Av. Javier Prado Este 1840",
+        "telefono": "01 2345678",
+        "email_contacto": "cj.motos@cjmotos.com"
+    },
+    "creado_por": {
+        "id": 1,
+        "nombres": "Cristhian",
+        "apellidos": "Infante Bure",
+        "username": "CINFANTE"
+    },
+    "actualizado_por": null,
+    "compra_detalles": [
+        {
+            "id": 1,
+            "compra_id": 1,
+            "producto_id": 4,
+            "cantidad_pedida": 20,
+            "cantidad_recibida": 20,
+            "precio_unitario": 9500,
+            "descuento": "0.00",
+            "subtotal": "190000.00",
+            "producto": {
+                "id": 4,
+                "codigo_sku": "MOT-001",
+                "codigo_barras": "MOT-HONDA-150",
+                "nombre": "HONDA XR 150L",
+                "es_vehiculo": 1
+            }
+        }
+    ],
+    "unidades_fisicas": [
+        {
+            "id": 1,
+            "compra_id": 1,
+            "producto_id": 4,
+            "lote_id": 1,
+            "nro_serie_chasis": "93HXR150L7M1002301",
+            "nro_motor": "XR150LE-9023401",
+            "color_nombre": "Negro",
+            "estado_stock": "disponible"
+        },
+        {
+            "id": 2,
+            "compra_id": 1,
+            "producto_id": 4,
+            "lote_id": 1,
+            "nro_serie_chasis": "93HXR150L7M1002302",
+            "nro_motor": "XR150LE-9023402",
+            "color_nombre": "Blanco",
+            "estado_stock": "disponible"
+        },
+        {
+            "id": 3,
+            "compra_id": 1,
+            "producto_id": 4,
+            "lote_id": 1,
+            "nro_serie_chasis": "93HXR150L7M1002303",
+            "nro_motor": "XR150LE-9023403",
+            "color_nombre": "Azul",
+            "estado_stock": "disponible"
+        },
+        {
+            "id": 4,
+            "compra_id": 1,
+            "producto_id": 4,
+            "lote_id": 1,
+            "nro_serie_chasis": "93HXR150L7M1002304",
+            "nro_motor": "XR150LE-9023404",
+            "color_nombre": "Rojo",
+            "estado_stock": "disponible"
+        },
+        {
+            "id": 5,
+            "compra_id": 1,
+            "producto_id": 4,
+            "lote_id": 1,
+            "nro_serie_chasis": "93HXR150L7M1002305",
+            "nro_motor": "XR150LE-9023405",
+            "color_nombre": "Negro",
+            "estado_stock": "disponible"
+        },
+        {
+            "id": 6,
+            "compra_id": 1,
+            "producto_id": 4,
+            "lote_id": 1,
+            "nro_serie_chasis": "93HXR150L7M1002306",
+            "nro_motor": "XR150LE-9023406",
+            "color_nombre": "Blanco",
+            "estado_stock": "disponible"
+        },
+        {
+            "id": 7,
+            "compra_id": 1,
+            "producto_id": 4,
+            "lote_id": 1,
+            "nro_serie_chasis": "93HXR150L7M1002307",
+            "nro_motor": "XR150LE-9023407",
+            "color_nombre": "Azul",
+            "estado_stock": "disponible"
+        },
+        {
+            "id": 8,
+            "compra_id": 1,
+            "producto_id": 4,
+            "lote_id": 1,
+            "nro_serie_chasis": "93HXR150L7M1002308",
+            "nro_motor": "XR150LE-9023408",
+            "color_nombre": "Rojo",
+            "estado_stock": "disponible"
+        },
+        {
+            "id": 9,
+            "compra_id": 1,
+            "producto_id": 4,
+            "lote_id": 1,
+            "nro_serie_chasis": "93HXR150L7M1002309",
+            "nro_motor": "XR150LE-9023409",
+            "color_nombre": "Negro",
+            "estado_stock": "disponible"
+        },
+        {
+            "id": 10,
+            "compra_id": 1,
+            "producto_id": 4,
+            "lote_id": 1,
+            "nro_serie_chasis": "93HXR150L7M1002310",
+            "nro_motor": "XR150LE-9023410",
+            "color_nombre": "Blanco",
+            "estado_stock": "disponible"
+        },
+        {
+            "id": 11,
+            "compra_id": 1,
+            "producto_id": 4,
+            "lote_id": 1,
+            "nro_serie_chasis": "93HXR150L7M1002311",
+            "nro_motor": "XR150LE-9023411",
+            "color_nombre": "Azul",
+            "estado_stock": "disponible"
+        },
+        {
+            "id": 12,
+            "compra_id": 1,
+            "producto_id": 4,
+            "lote_id": 1,
+            "nro_serie_chasis": "93HXR150L7M1002312",
+            "nro_motor": "XR150LE-9023412",
+            "color_nombre": "Rojo",
+            "estado_stock": "disponible"
+        },
+        {
+            "id": 13,
+            "compra_id": 1,
+            "producto_id": 4,
+            "lote_id": 1,
+            "nro_serie_chasis": "93HXR150L7M1002313",
+            "nro_motor": "XR150LE-9023413",
+            "color_nombre": "Negro",
+            "estado_stock": "disponible"
+        },
+        {
+            "id": 14,
+            "compra_id": 1,
+            "producto_id": 4,
+            "lote_id": 1,
+            "nro_serie_chasis": "93HXR150L7M1002314",
+            "nro_motor": "XR150LE-9023414",
+            "color_nombre": "Blanco",
+            "estado_stock": "disponible"
+        },
+        {
+            "id": 15,
+            "compra_id": 1,
+            "producto_id": 4,
+            "lote_id": 1,
+            "nro_serie_chasis": "93HXR150L7M1002315",
+            "nro_motor": "XR150LE-9023415",
+            "color_nombre": "Azul",
+            "estado_stock": "disponible"
+        },
+        {
+            "id": 16,
+            "compra_id": 1,
+            "producto_id": 4,
+            "lote_id": 1,
+            "nro_serie_chasis": "93HXR150L7M1002316",
+            "nro_motor": "XR150LE-9023416",
+            "color_nombre": "Rojo",
+            "estado_stock": "disponible"
+        },
+        {
+            "id": 17,
+            "compra_id": 1,
+            "producto_id": 4,
+            "lote_id": 1,
+            "nro_serie_chasis": "93HXR150L7M1002317",
+            "nro_motor": "XR150LE-9023417",
+            "color_nombre": "Negro",
+            "estado_stock": "disponible"
+        },
+        {
+            "id": 18,
+            "compra_id": 1,
+            "producto_id": 4,
+            "lote_id": 1,
+            "nro_serie_chasis": "93HXR150L7M1002318",
+            "nro_motor": "XR150LE-9023418",
+            "color_nombre": "Blanco",
+            "estado_stock": "disponible"
+        },
+        {
+            "id": 19,
+            "compra_id": 1,
+            "producto_id": 4,
+            "lote_id": 1,
+            "nro_serie_chasis": "93HXR150L7M1002319",
+            "nro_motor": "XR150LE-9023419",
+            "color_nombre": "Azul",
+            "estado_stock": "disponible"
+        },
+        {
+            "id": 20,
+            "compra_id": 1,
+            "producto_id": 4,
+            "lote_id": 1,
+            "nro_serie_chasis": "93HXR150L7M1002320",
+            "nro_motor": "XR150LE-9023420",
+            "color_nombre": "Rojo",
+            "estado_stock": "disponible"
+        }
+    ],
+    "metodo_pago": {
+        "id": 2,
+        "nombre": "Transferencia BCP Local"
+    },
+    "pagos": [
+        {
+            "id": 1,
+            "compra_id": 1,
+            "monto": "190000.00",
+            "fecha_pago": "2025-01-15 10:00:00",
+            "numero_transaccion": "TXN-8293-4710-5621",
+            "documento_referencia": "TXN-8293-4710-5621.png"
+        }
+    ]
+}

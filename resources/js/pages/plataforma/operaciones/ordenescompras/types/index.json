@@ -1,0 +1,1364 @@
+{
+    "ordenes_compras": [
+        {
+            "id": 1,
+            "numero_orden": "OC-2025-01-01",
+            "tipo_compra": "internacional",
+            "proveedor_id": 2,
+            "sucursal_destino_id": 1,
+            "incoterm": "FOB",
+            "lugar_incoterm": "Shanghai, China",
+            "nro_dua": "DUA-2025-00001",
+            "nro_bl": "BL-HONDA-001",
+            "moneda": "USD",
+            "tipo_cambio": "3.5000",
+            "impuestos": "24700.00",
+            "gastos_envio": "10000.00",
+            "seguro": "1500.00",
+            "gastos_aduana": "2000.00",
+            "total": "190000.00",
+            "estado": "recibido",
+            "estado_pago": "pagado",
+            "fecha_compra": "2025-01-15 10:00:00",
+            "fecha_llegada_estimada": "2025-02-28 00:00:00",
+            "fecha_llegada_real": "2025-02-25 14:30:00",
+            "metodo_pago_id": 2,
+            "observaciones": "Importación de motos Honda XR150 para stock inicial",
+            "motivo_cancelacion_id": null,
+            "created_by": 1,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-29T19:48:18.000000Z",
+            "updated_at": "2026-05-29T19:48:18.000000Z",
+            "deleted_at": null,
+            "proveedor": {
+                "id": 2,
+                "razon_social": "CHINA MOTORPARTS INTERNATIONAL LTD",
+                "ruc": "20345678901"
+            },
+            "sucursal_destino": {
+                "id": 1,
+                "codigo": "CJM-LIM-01",
+                "nombre": "CJ MOTOS - CASA CENTRAL",
+                "ruc": "20521394183"
+            },
+            "detalles_compra": [
+                {
+                    "id": 1,
+                    "compra_id": 1,
+                    "producto_id": 4,
+                    "cantidad_pedida": 20,
+                    "precio_unitario": 9500,
+                    "subtotal": "190000.00",
+                    "producto": {
+                        "id": 4,
+                        "codigo_sku": "MOT-001",
+                        "codigo_barras": "MOT-HONDA-150",
+                        "nombre": "HONDA XR 150L",
+                        "es_vehiculo": 1
+                    }
+                }
+            ],
+            "creado_por": {
+                "id": 1,
+                "nombres": "Cristhian",
+                "username": "CINFANTE"
+            },
+            "actualizado_por": null,
+            "motivo_cancelacion": null,
+            "unidades_fisicas": [
+                {
+                    "id": 1,
+                    "compra_id": 1,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 2,
+                    "compra_id": 1,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 3,
+                    "compra_id": 1,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 4,
+                    "compra_id": 1,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 5,
+                    "compra_id": 1,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 6,
+                    "compra_id": 1,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 7,
+                    "compra_id": 1,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 8,
+                    "compra_id": 1,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 9,
+                    "compra_id": 1,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 10,
+                    "compra_id": 1,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 11,
+                    "compra_id": 1,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 12,
+                    "compra_id": 1,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 13,
+                    "compra_id": 1,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 14,
+                    "compra_id": 1,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 15,
+                    "compra_id": 1,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 16,
+                    "compra_id": 1,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 17,
+                    "compra_id": 1,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 18,
+                    "compra_id": 1,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 19,
+                    "compra_id": 1,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 20,
+                    "compra_id": 1,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "numero_orden": "OC-2025-01-02",
+            "tipo_compra": "internacional",
+            "proveedor_id": 2,
+            "sucursal_destino_id": 1,
+            "incoterm": "FOB",
+            "lugar_incoterm": "Shanghai, China",
+            "nro_dua": "DUA-2025-00002",
+            "nro_bl": "BL-HONDA-002",
+            "moneda": "USD",
+            "tipo_cambio": "3.5000",
+            "impuestos": "30160.00",
+            "gastos_envio": "10000.00",
+            "seguro": "1800.00",
+            "gastos_aduana": "2200.00",
+            "total": "232000.00",
+            "estado": "recibido",
+            "estado_pago": "pagado",
+            "fecha_compra": "2025-03-01 10:00:00",
+            "fecha_llegada_estimada": "2025-04-15 00:00:00",
+            "fecha_llegada_real": "2025-04-12 10:00:00",
+            "metodo_pago_id": 2,
+            "observaciones": null,
+            "motivo_cancelacion_id": null,
+            "created_by": 1,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-29T19:48:18.000000Z",
+            "updated_at": "2026-05-29T19:48:18.000000Z",
+            "deleted_at": null,
+            "proveedor": {
+                "id": 2,
+                "razon_social": "CHINA MOTORPARTS INTERNATIONAL LTD",
+                "ruc": "20345678901"
+            },
+            "sucursal_destino": {
+                "id": 1,
+                "codigo": "CJM-LIM-01",
+                "nombre": "CJ MOTOS - CASA CENTRAL",
+                "ruc": "20521394183"
+            },
+            "detalles_compra": [
+                {
+                    "id": 2,
+                    "compra_id": 2,
+                    "producto_id": 4,
+                    "cantidad_pedida": 25,
+                    "precio_unitario": 9280,
+                    "subtotal": "232000.00",
+                    "producto": {
+                        "id": 4,
+                        "codigo_sku": "MOT-001",
+                        "codigo_barras": "MOT-HONDA-150",
+                        "nombre": "HONDA XR 150L",
+                        "es_vehiculo": 1
+                    }
+                },
+                {
+                    "id": 3,
+                    "compra_id": 2,
+                    "producto_id": 1,
+                    "cantidad_pedida": 300,
+                    "precio_unitario": 20,
+                    "subtotal": "6000.00",
+                    "producto": {
+                        "id": 1,
+                        "codigo_sku": "LUBRI-001",
+                        "codigo_barras": "LUBRI-10W40S-MOT",
+                        "nombre": "ACEITE MOTUL 7100 10W-40 4T",
+                        "es_vehiculo": 0
+                    }
+                }
+            ],
+            "creado_por": {
+                "id": 1,
+                "nombres": "Cristhian",
+                "username": "CINFANTE"
+            },
+            "actualizado_por": null,
+            "motivo_cancelacion": null,
+            "unidades_fisicas": [
+                {
+                    "id": 21,
+                    "compra_id": 2,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 22,
+                    "compra_id": 2,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 23,
+                    "compra_id": 2,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 24,
+                    "compra_id": 2,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 25,
+                    "compra_id": 2,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 26,
+                    "compra_id": 2,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 27,
+                    "compra_id": 2,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 28,
+                    "compra_id": 2,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 29,
+                    "compra_id": 2,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 30,
+                    "compra_id": 2,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 31,
+                    "compra_id": 2,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 32,
+                    "compra_id": 2,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 33,
+                    "compra_id": 2,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 34,
+                    "compra_id": 2,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 35,
+                    "compra_id": 2,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 36,
+                    "compra_id": 2,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 37,
+                    "compra_id": 2,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 38,
+                    "compra_id": 2,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 39,
+                    "compra_id": 2,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 40,
+                    "compra_id": 2,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 41,
+                    "compra_id": 2,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 42,
+                    "compra_id": 2,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 43,
+                    "compra_id": 2,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 44,
+                    "compra_id": 2,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 45,
+                    "compra_id": 2,
+                    "producto_id": 4,
+                    "estado_stock": "disponible"
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "numero_orden": "OC-2025-01-03",
+            "tipo_compra": "internacional",
+            "proveedor_id": 2,
+            "sucursal_destino_id": 1,
+            "incoterm": "FOB",
+            "lugar_incoterm": "Bangkok, Tailandia",
+            "nro_dua": "DUA-2025-00003",
+            "nro_bl": "BL-YAMAHA-001",
+            "moneda": "USD",
+            "tipo_cambio": "3.5000",
+            "impuestos": "31850.00",
+            "gastos_envio": "10000.00",
+            "seguro": "1900.00",
+            "gastos_aduana": "2300.00",
+            "total": "245000.00",
+            "estado": "recibido",
+            "estado_pago": "pagado",
+            "fecha_compra": "2025-02-10 11:00:00",
+            "fecha_llegada_estimada": "2025-03-25 00:00:00",
+            "fecha_llegada_real": "2025-03-20 10:15:00",
+            "metodo_pago_id": 2,
+            "observaciones": null,
+            "motivo_cancelacion_id": null,
+            "created_by": 1,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-29T19:48:18.000000Z",
+            "updated_at": "2026-05-29T19:48:18.000000Z",
+            "deleted_at": null,
+            "proveedor": {
+                "id": 2,
+                "razon_social": "CHINA MOTORPARTS INTERNATIONAL LTD",
+                "ruc": "20345678901"
+            },
+            "sucursal_destino": {
+                "id": 1,
+                "codigo": "CJM-LIM-01",
+                "nombre": "CJ MOTOS - CASA CENTRAL",
+                "ruc": "20521394183"
+            },
+            "detalles_compra": [
+                {
+                    "id": 4,
+                    "compra_id": 3,
+                    "producto_id": 5,
+                    "cantidad_pedida": 25,
+                    "precio_unitario": 9800,
+                    "subtotal": "245000.00",
+                    "producto": {
+                        "id": 5,
+                        "codigo_sku": "MOT-002",
+                        "codigo_barras": "MOT-YAMAHA-150",
+                        "nombre": "YAMAHA MT 15",
+                        "es_vehiculo": 1
+                    }
+                }
+            ],
+            "creado_por": {
+                "id": 1,
+                "nombres": "Cristhian",
+                "username": "CINFANTE"
+            },
+            "actualizado_por": null,
+            "motivo_cancelacion": null,
+            "unidades_fisicas": [
+                {
+                    "id": 46,
+                    "compra_id": 3,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 47,
+                    "compra_id": 3,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 48,
+                    "compra_id": 3,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 49,
+                    "compra_id": 3,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 50,
+                    "compra_id": 3,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 51,
+                    "compra_id": 3,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 52,
+                    "compra_id": 3,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 53,
+                    "compra_id": 3,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 54,
+                    "compra_id": 3,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 55,
+                    "compra_id": 3,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 56,
+                    "compra_id": 3,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 57,
+                    "compra_id": 3,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 58,
+                    "compra_id": 3,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 59,
+                    "compra_id": 3,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 60,
+                    "compra_id": 3,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 61,
+                    "compra_id": 3,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 62,
+                    "compra_id": 3,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 63,
+                    "compra_id": 3,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 64,
+                    "compra_id": 3,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 65,
+                    "compra_id": 3,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 66,
+                    "compra_id": 3,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 67,
+                    "compra_id": 3,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 68,
+                    "compra_id": 3,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 69,
+                    "compra_id": 3,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 70,
+                    "compra_id": 3,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "numero_orden": "OC-2025-01-04",
+            "tipo_compra": "internacional",
+            "proveedor_id": 2,
+            "sucursal_destino_id": 1,
+            "incoterm": "FOB",
+            "lugar_incoterm": "Bangkok, Tailandia",
+            "nro_dua": "DUA-2025-00004",
+            "nro_bl": "BL-YAMAHA-002",
+            "moneda": "USD",
+            "tipo_cambio": "3.5000",
+            "impuestos": "21060.00",
+            "gastos_envio": "10000.00",
+            "seguro": "1400.00",
+            "gastos_aduana": "1800.00",
+            "total": "162000.00",
+            "estado": "recibido",
+            "estado_pago": "pagado",
+            "fecha_compra": "2025-03-01 11:00:00",
+            "fecha_llegada_estimada": "2025-04-15 00:00:00",
+            "fecha_llegada_real": "2025-04-12 10:15:00",
+            "metodo_pago_id": 2,
+            "observaciones": null,
+            "motivo_cancelacion_id": null,
+            "created_by": 1,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-29T19:48:18.000000Z",
+            "updated_at": "2026-05-29T19:48:18.000000Z",
+            "deleted_at": null,
+            "proveedor": {
+                "id": 2,
+                "razon_social": "CHINA MOTORPARTS INTERNATIONAL LTD",
+                "ruc": "20345678901"
+            },
+            "sucursal_destino": {
+                "id": 1,
+                "codigo": "CJM-LIM-01",
+                "nombre": "CJ MOTOS - CASA CENTRAL",
+                "ruc": "20521394183"
+            },
+            "detalles_compra": [
+                {
+                    "id": 5,
+                    "compra_id": 4,
+                    "producto_id": 5,
+                    "cantidad_pedida": 18,
+                    "precio_unitario": 9000,
+                    "subtotal": "162000.00",
+                    "producto": {
+                        "id": 5,
+                        "codigo_sku": "MOT-002",
+                        "codigo_barras": "MOT-YAMAHA-150",
+                        "nombre": "YAMAHA MT 15",
+                        "es_vehiculo": 1
+                    }
+                }
+            ],
+            "creado_por": {
+                "id": 1,
+                "nombres": "Cristhian",
+                "username": "CINFANTE"
+            },
+            "actualizado_por": null,
+            "motivo_cancelacion": null,
+            "unidades_fisicas": [
+                {
+                    "id": 71,
+                    "compra_id": 4,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 72,
+                    "compra_id": 4,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 73,
+                    "compra_id": 4,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 74,
+                    "compra_id": 4,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 75,
+                    "compra_id": 4,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 76,
+                    "compra_id": 4,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 77,
+                    "compra_id": 4,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 78,
+                    "compra_id": 4,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 79,
+                    "compra_id": 4,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 80,
+                    "compra_id": 4,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 81,
+                    "compra_id": 4,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 82,
+                    "compra_id": 4,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 83,
+                    "compra_id": 4,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 84,
+                    "compra_id": 4,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 85,
+                    "compra_id": 4,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 86,
+                    "compra_id": 4,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 87,
+                    "compra_id": 4,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 88,
+                    "compra_id": 4,
+                    "producto_id": 5,
+                    "estado_stock": "disponible"
+                }
+            ]
+        },
+        {
+            "id": 5,
+            "numero_orden": "OC-2025-01-05",
+            "tipo_compra": "internacional",
+            "proveedor_id": 1,
+            "sucursal_destino_id": 1,
+            "incoterm": "FOB",
+            "lugar_incoterm": "Houston, USA",
+            "nro_dua": "DUA-2025-00005",
+            "nro_bl": "BL-MOTUL-001",
+            "moneda": "USD",
+            "tipo_cambio": "1.0000",
+            "impuestos": "600.00",
+            "gastos_envio": "0.00",
+            "seguro": "0.00",
+            "gastos_aduana": "150.00",
+            "total": "5000.00",
+            "estado": "recibido",
+            "estado_pago": "pagado",
+            "fecha_compra": "2025-03-05 09:30:00",
+            "fecha_llegada_estimada": "2025-03-07 00:00:00",
+            "fecha_llegada_real": "2025-03-06 16:00:00",
+            "metodo_pago_id": 1,
+            "observaciones": "Compra de aceite Motul para mantenimiento",
+            "motivo_cancelacion_id": null,
+            "created_by": 1,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-29T19:48:18.000000Z",
+            "updated_at": "2026-05-29T19:48:18.000000Z",
+            "deleted_at": null,
+            "proveedor": {
+                "id": 1,
+                "razon_social": "REPUESTOS MOTOR SAC",
+                "ruc": "20100000001"
+            },
+            "sucursal_destino": {
+                "id": 1,
+                "codigo": "CJM-LIM-01",
+                "nombre": "CJ MOTOS - CASA CENTRAL",
+                "ruc": "20521394183"
+            },
+            "detalles_compra": [
+                {
+                    "id": 6,
+                    "compra_id": 5,
+                    "producto_id": 1,
+                    "cantidad_pedida": 200,
+                    "precio_unitario": 25,
+                    "subtotal": "5000.00",
+                    "producto": {
+                        "id": 1,
+                        "codigo_sku": "LUBRI-001",
+                        "codigo_barras": "LUBRI-10W40S-MOT",
+                        "nombre": "ACEITE MOTUL 7100 10W-40 4T",
+                        "es_vehiculo": 0
+                    }
+                }
+            ],
+            "creado_por": {
+                "id": 1,
+                "nombres": "Cristhian",
+                "username": "CINFANTE"
+            },
+            "actualizado_por": null,
+            "motivo_cancelacion": null,
+            "unidades_fisicas": []
+        },
+        {
+            "id": 6,
+            "numero_orden": "OC-2025-01-06",
+            "tipo_compra": "internacional",
+            "proveedor_id": 1,
+            "sucursal_destino_id": 1,
+            "incoterm": "FOB",
+            "lugar_incoterm": "Houston, USA",
+            "nro_dua": "DUA-2025-00006",
+            "nro_bl": "BL-MOTUL-002",
+            "moneda": "USD",
+            "tipo_cambio": "1.0000",
+            "impuestos": "450.00",
+            "gastos_envio": "0.00",
+            "seguro": "0.00",
+            "gastos_aduana": "120.00",
+            "total": "3750.00",
+            "estado": "recibido",
+            "estado_pago": "pagado",
+            "fecha_compra": "2025-03-10 09:30:00",
+            "fecha_llegada_estimada": "2025-03-12 00:00:00",
+            "fecha_llegada_real": "2025-03-11 16:00:00",
+            "metodo_pago_id": 1,
+            "observaciones": null,
+            "motivo_cancelacion_id": null,
+            "created_by": 1,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-29T19:48:18.000000Z",
+            "updated_at": "2026-05-29T19:48:18.000000Z",
+            "deleted_at": null,
+            "proveedor": {
+                "id": 1,
+                "razon_social": "REPUESTOS MOTOR SAC",
+                "ruc": "20100000001"
+            },
+            "sucursal_destino": {
+                "id": 1,
+                "codigo": "CJM-LIM-01",
+                "nombre": "CJ MOTOS - CASA CENTRAL",
+                "ruc": "20521394183"
+            },
+            "detalles_compra": [
+                {
+                    "id": 7,
+                    "compra_id": 6,
+                    "producto_id": 1,
+                    "cantidad_pedida": 150,
+                    "precio_unitario": 25,
+                    "subtotal": "3750.00",
+                    "producto": {
+                        "id": 1,
+                        "codigo_sku": "LUBRI-001",
+                        "codigo_barras": "LUBRI-10W40S-MOT",
+                        "nombre": "ACEITE MOTUL 7100 10W-40 4T",
+                        "es_vehiculo": 0
+                    }
+                }
+            ],
+            "creado_por": {
+                "id": 1,
+                "nombres": "Cristhian",
+                "username": "CINFANTE"
+            },
+            "actualizado_por": null,
+            "motivo_cancelacion": null,
+            "unidades_fisicas": []
+        },
+        {
+            "id": 7,
+            "numero_orden": "OC-2025-01-07",
+            "tipo_compra": "internacional",
+            "proveedor_id": 1,
+            "sucursal_destino_id": 1,
+            "incoterm": "FOB",
+            "lugar_incoterm": "Osaka, Japón",
+            "nro_dua": "DUA-2025-00007",
+            "nro_bl": "BL-YUASA-001",
+            "moneda": "USD",
+            "tipo_cambio": "1.0000",
+            "impuestos": "960.00",
+            "gastos_envio": "0.00",
+            "seguro": "0.00",
+            "gastos_aduana": "200.00",
+            "total": "8000.00",
+            "estado": "recibido",
+            "estado_pago": "pagado",
+            "fecha_compra": "2025-03-10 14:00:00",
+            "fecha_llegada_estimada": "2025-03-12 00:00:00",
+            "fecha_llegada_real": "2025-03-11 11:00:00",
+            "metodo_pago_id": 1,
+            "observaciones": null,
+            "motivo_cancelacion_id": null,
+            "created_by": 1,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-29T19:48:18.000000Z",
+            "updated_at": "2026-05-29T19:48:18.000000Z",
+            "deleted_at": null,
+            "proveedor": {
+                "id": 1,
+                "razon_social": "REPUESTOS MOTOR SAC",
+                "ruc": "20100000001"
+            },
+            "sucursal_destino": {
+                "id": 1,
+                "codigo": "CJM-LIM-01",
+                "nombre": "CJ MOTOS - CASA CENTRAL",
+                "ruc": "20521394183"
+            },
+            "detalles_compra": [
+                {
+                    "id": 8,
+                    "compra_id": 7,
+                    "producto_id": 2,
+                    "cantidad_pedida": 100,
+                    "precio_unitario": 80,
+                    "subtotal": "8000.00",
+                    "producto": {
+                        "id": 2,
+                        "codigo_sku": "BAT-001",
+                        "codigo_barras": "BAT-YUASA-12V",
+                        "nombre": "BATERIA YUASA 12V",
+                        "es_vehiculo": 0
+                    }
+                }
+            ],
+            "creado_por": {
+                "id": 1,
+                "nombres": "Cristhian",
+                "username": "CINFANTE"
+            },
+            "actualizado_por": null,
+            "motivo_cancelacion": null,
+            "unidades_fisicas": []
+        },
+        {
+            "id": 8,
+            "numero_orden": "OC-2025-01-08",
+            "tipo_compra": "internacional",
+            "proveedor_id": 1,
+            "sucursal_destino_id": 1,
+            "incoterm": "FOB",
+            "lugar_incoterm": "Osaka, Japón",
+            "nro_dua": "DUA-2025-00008",
+            "nro_bl": "BL-YUASA-002",
+            "moneda": "USD",
+            "tipo_cambio": "1.0000",
+            "impuestos": "450.00",
+            "gastos_envio": "0.00",
+            "seguro": "0.00",
+            "gastos_aduana": "100.00",
+            "total": "3750.00",
+            "estado": "recibido",
+            "estado_pago": "pagado",
+            "fecha_compra": "2025-03-05 09:30:00",
+            "fecha_llegada_estimada": "2025-03-12 00:00:00",
+            "fecha_llegada_real": "2025-03-11 16:00:00",
+            "metodo_pago_id": 1,
+            "observaciones": null,
+            "motivo_cancelacion_id": null,
+            "created_by": 1,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-29T19:48:18.000000Z",
+            "updated_at": "2026-05-29T19:48:18.000000Z",
+            "deleted_at": null,
+            "proveedor": {
+                "id": 1,
+                "razon_social": "REPUESTOS MOTOR SAC",
+                "ruc": "20100000001"
+            },
+            "sucursal_destino": {
+                "id": 1,
+                "codigo": "CJM-LIM-01",
+                "nombre": "CJ MOTOS - CASA CENTRAL",
+                "ruc": "20521394183"
+            },
+            "detalles_compra": [
+                {
+                    "id": 9,
+                    "compra_id": 8,
+                    "producto_id": 2,
+                    "cantidad_pedida": 50,
+                    "precio_unitario": 75,
+                    "subtotal": "3750.00",
+                    "producto": {
+                        "id": 2,
+                        "codigo_sku": "BAT-001",
+                        "codigo_barras": "BAT-YUASA-12V",
+                        "nombre": "BATERIA YUASA 12V",
+                        "es_vehiculo": 0
+                    }
+                }
+            ],
+            "creado_por": {
+                "id": 1,
+                "nombres": "Cristhian",
+                "username": "CINFANTE"
+            },
+            "actualizado_por": null,
+            "motivo_cancelacion": null,
+            "unidades_fisicas": []
+        },
+        {
+            "id": 9,
+            "numero_orden": "OC-2025-01-09",
+            "tipo_compra": "internacional",
+            "proveedor_id": 1,
+            "sucursal_destino_id": 1,
+            "incoterm": "FOB",
+            "lugar_incoterm": "Miami, USA",
+            "nro_dua": "DUA-2025-00009",
+            "nro_bl": "BL-FILTROS-001",
+            "moneda": "USD",
+            "tipo_cambio": "1.0000",
+            "impuestos": "60.00",
+            "gastos_envio": "0.00",
+            "seguro": "0.00",
+            "gastos_aduana": "50.00",
+            "total": "500.00",
+            "estado": "recibido",
+            "estado_pago": "pagado",
+            "fecha_compra": "2025-03-10 10:00:00",
+            "fecha_llegada_estimada": "2025-03-17 00:00:00",
+            "fecha_llegada_real": "2025-03-16 09:00:00",
+            "metodo_pago_id": 1,
+            "observaciones": "Filtros de aire para mantenimiento preventivo",
+            "motivo_cancelacion_id": null,
+            "created_by": 1,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-29T19:48:18.000000Z",
+            "updated_at": "2026-05-29T19:48:18.000000Z",
+            "deleted_at": null,
+            "proveedor": {
+                "id": 1,
+                "razon_social": "REPUESTOS MOTOR SAC",
+                "ruc": "20100000001"
+            },
+            "sucursal_destino": {
+                "id": 1,
+                "codigo": "CJM-LIM-01",
+                "nombre": "CJ MOTOS - CASA CENTRAL",
+                "ruc": "20521394183"
+            },
+            "detalles_compra": [
+                {
+                    "id": 10,
+                    "compra_id": 9,
+                    "producto_id": 3,
+                    "cantidad_pedida": 100,
+                    "precio_unitario": 5,
+                    "subtotal": "500.00",
+                    "producto": {
+                        "id": 3,
+                        "codigo_sku": "FIL-001",
+                        "codigo_barras": "FIL-HONDA-AIRE",
+                        "nombre": "FILTRO DE AIRE HONDA",
+                        "es_vehiculo": 0
+                    }
+                }
+            ],
+            "creado_por": {
+                "id": 1,
+                "nombres": "Cristhian",
+                "username": "CINFANTE"
+            },
+            "actualizado_por": null,
+            "motivo_cancelacion": null,
+            "unidades_fisicas": []
+        },
+        {
+            "id": 10,
+            "numero_orden": "OC-2025-01-10",
+            "tipo_compra": "internacional",
+            "proveedor_id": 2,
+            "sucursal_destino_id": 1,
+            "incoterm": "CIF",
+            "lugar_incoterm": "Mumbai, India",
+            "nro_dua": "DUA-2025-00010",
+            "nro_bl": "BL-KTM-001",
+            "moneda": "USD",
+            "tipo_cambio": "3.5000",
+            "impuestos": "27780.00",
+            "gastos_envio": "5000.00",
+            "seguro": "2500.00",
+            "gastos_aduana": "3000.00",
+            "total": "248780.00",
+            "estado": "recibido",
+            "estado_pago": "pagado",
+            "fecha_compra": "2025-03-20 09:00:00",
+            "fecha_llegada_estimada": "2025-04-30 00:00:00",
+            "fecha_llegada_real": "2025-04-28 14:00:00",
+            "metodo_pago_id": 2,
+            "observaciones": "Importación premium - Incluye garantía extendida",
+            "motivo_cancelacion_id": null,
+            "created_by": 1,
+            "updated_by": null,
+            "deleted_by": null,
+            "created_at": "2026-05-29T19:48:18.000000Z",
+            "updated_at": "2026-05-29T19:48:18.000000Z",
+            "deleted_at": null,
+            "proveedor": {
+                "id": 2,
+                "razon_social": "CHINA MOTORPARTS INTERNATIONAL LTD",
+                "ruc": "20345678901"
+            },
+            "sucursal_destino": {
+                "id": 1,
+                "codigo": "CJM-LIM-01",
+                "nombre": "CJ MOTOS - CASA CENTRAL",
+                "ruc": "20521394183"
+            },
+            "detalles_compra": [
+                {
+                    "id": 11,
+                    "compra_id": 10,
+                    "producto_id": 6,
+                    "cantidad_pedida": 18,
+                    "precio_unitario": 12000,
+                    "subtotal": "216000.00",
+                    "producto": {
+                        "id": 6,
+                        "codigo_sku": "MOT-003",
+                        "codigo_barras": "MOT-KTM-250",
+                        "nombre": "KTM DUKE 250",
+                        "es_vehiculo": 1
+                    }
+                }
+            ],
+            "creado_por": {
+                "id": 1,
+                "nombres": "Cristhian",
+                "username": "CINFANTE"
+            },
+            "actualizado_por": null,
+            "motivo_cancelacion": null,
+            "unidades_fisicas": [
+                {
+                    "id": 89,
+                    "compra_id": 10,
+                    "producto_id": 6,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 90,
+                    "compra_id": 10,
+                    "producto_id": 6,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 91,
+                    "compra_id": 10,
+                    "producto_id": 6,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 92,
+                    "compra_id": 10,
+                    "producto_id": 6,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 93,
+                    "compra_id": 10,
+                    "producto_id": 6,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 94,
+                    "compra_id": 10,
+                    "producto_id": 6,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 95,
+                    "compra_id": 10,
+                    "producto_id": 6,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 96,
+                    "compra_id": 10,
+                    "producto_id": 6,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 97,
+                    "compra_id": 10,
+                    "producto_id": 6,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 98,
+                    "compra_id": 10,
+                    "producto_id": 6,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 99,
+                    "compra_id": 10,
+                    "producto_id": 6,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 100,
+                    "compra_id": 10,
+                    "producto_id": 6,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 101,
+                    "compra_id": 10,
+                    "producto_id": 6,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 102,
+                    "compra_id": 10,
+                    "producto_id": 6,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 103,
+                    "compra_id": 10,
+                    "producto_id": 6,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 104,
+                    "compra_id": 10,
+                    "producto_id": 6,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 105,
+                    "compra_id": 10,
+                    "producto_id": 6,
+                    "estado_stock": "disponible"
+                },
+                {
+                    "id": 106,
+                    "compra_id": 10,
+                    "producto_id": 6,
+                    "estado_stock": "disponible"
+                }
+            ]
+        }
+    ],
+    "proveedores": [
+        {
+            "id": 1,
+            "razon_social": "REPUESTOS MOTOR SAC"
+        },
+        {
+            "id": 2,
+            "razon_social": "CHINA MOTORPARTS INTERNATIONAL LTD"
+        }
+    ],
+    "sucursales": [
+        {
+            "id": 1,
+            "nombre": "CJ MOTOS - CASA CENTRAL"
+        },
+        {
+            "id": 2,
+            "nombre": "CJ MOTOS - PIURA"
+        },
+        {
+            "id": 3,
+            "nombre": "CJ MOTOS - CHICLAYO"
+        }
+    ]
+}

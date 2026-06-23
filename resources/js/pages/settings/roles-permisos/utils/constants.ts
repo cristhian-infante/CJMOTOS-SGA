@@ -1,0 +1,35 @@
+export const MODULE_TRANSLATIONS: Record<string, string> = {
+    asig_ubi: 'ASIGNAR UBICACIONES',
+    roles: 'ROLES Y PERMISOS',
+    sucursales: 'SUCURSALES',
+};
+
+export const PERMISSION_LABELS: Record<string, { label: string; description: string }> = {
+    view: { label: 'Ver todo', description: 'Permite ver todos los registros.' },
+    show: { label: 'Mostrar Detalle', description: 'Permite ver el detalle completo de un registro.' },
+    index: { label: 'Ver listado', description: 'Permite ver el listado completo de registros.' },
+    create: { label: 'Crear', description: 'Permite crear y guardar nuevos elementos.' },
+    edit: { label: 'Editar', description: 'Permite ver los registros para poder modificarlos.' },
+    status: { label: 'Cambiar estado', description: 'Permite activar o desactivar registros.' },
+    delete: { label: 'Mover a papelera', description: 'Permite eliminar lógicamente (recuperable).' },
+    restore: { label: 'Restaurar', description: 'Permite recuperar registros desde la papelera.' },
+    destroy: { label: 'Eliminar definitivamente', description: 'Permite eliminar físicamente registros.' },
+    'bulk-destroy': { label: 'Eliminación masiva', description: 'Permite eliminar físicamente múltiples registros.' },
+    audit: { label: 'Auditoría', description: 'Permite ver el historial de cambios de los registros.' },
+    trash: { label: 'Papelera', description: 'Permite ver registros eliminados.' },
+    import: { label: 'Importar', description: 'Permite importar registros desde un archivo.' },
+    update: { label: 'Actualizar', description: 'Permite actualizar registros.' },
+    export: { label: 'Exportar', description: 'Permite exportar registros a un archivo.' },
+    print: { label: 'Imprimir', description: 'Permite imprimir listados o reportes.' },
+    password: { label: 'Cambiar contraseña', description: 'Permite cambiar la contraseña del usuario.' },
+    avatar: { label: 'Cambiar foto de perfil', description: 'Permite actualizar la foto del usuario.' },
+    'assign-roles': { label: 'Asignar roles', description: 'Permite asignar o revocar roles a un usuario.' },
+    'force-delete': { label: 'Eliminar definitivamente', description: 'Permite eliminar físicamente registros.' },
+    'update-password': { label: 'Cambiar contraseña', description: 'Permite cambiar la contraseña del usuario.' },
+    'view-trash': { label: 'Ver papelera', description: 'Permite ver registros eliminados lógicamente.' },
+    cancel: { label: 'Cancelar', description: 'Permite cancelar y/o anular transferencias.' },
+    'load-units': { label: 'Cargar unidades', description: 'Permite cargar unidades físicas en transferencias.' },
+    'approve': { label: 'Aprobar', description: 'Permite aprobar transferencias.' },
+    'store': { label: 'Registrar', description: 'Permite registrar Nuevos datos.' },
+
+};

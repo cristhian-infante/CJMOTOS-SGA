@@ -1,0 +1,636 @@
+Schema::create('sucursales', function (Blueprint $table) {
+            $table->id();
+            $table->string('codigo', 10)->unique();
+            $table->string('ruc', 11)->nullable()->unique();
+            $table->string('nombre');
+            $table->string('direccion');
+            $table->string('telefono')->nullable();
+            $table->string('email_contacto')->nullable();
+            $table->string('ciudad');
+            $table->boolean('esta_activo')->default(true);
+            $table->boolean('es_principal')->default(false);            
+            //campos de auditoria
+            $table->unsignedBigInteger('created_by')->nullable();
+            $table->unsignedBigInteger('updated_by')->nullable();
+            $table->unsignedBigInteger('deleted_by')->nullable();
+            $table->timestamps();            
+            $table->softDeletes();
+        });
+Schema::create('users', function (Blueprint $table) {
+            $table->id();
+            $table->foreignId('sucursal_id')->constrained('sucursales')->restrictOnDelete();
+            $table->enum('tipo_documento', ['DNI', 'Pasaporte', 'Otro'])->default('DNI');
+            $table->string('documento', 20)->unique();
+            $table->string('nombres');                    // Nuevo: Nombre del usuario
+            $table->string('apellidos');                  // Nuevo: Apellido del usuario
+            $table->string('email')->unique();
+            $table->string('username')->unique();        // Nuevo: Nombre de usuario para login
+            $table->timestamp('email_verified_at')->nullable();
+            $table->string('password');
+            $table->boolean('requiere_cambio_contrasena')->default(false);
+            $table->string('telefono')->nullable();
+            $table->string('direccion')->nullable();
+            $table->enum('sexo', ['M', 'F', 'O'])->nullable();
+            $table->boolean('esta_activo')->default(true);
+            $table->rememberToken();
+            $table->timestamps();
+            $table->softDeletes();
+            
+            // Auditoría
+            $table->foreignId('created_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('updated_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('deleted_by')->nullable()->constrained('users')->nullOnDelete();
+        });
+Schema::create('categorias', function (Blueprint $table) {
+            $table->id();
+            $table->string('nombre', 200);
+            $table->text('descripcion')->nullable();
+            $table->boolean('esta_activo')->default(true); 
+            //Auditorias                    
+            $table->foreignId('created_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('updated_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('deleted_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->timestamps();   
+            $table->softDeletes();
+        });
+        Schema::create('marcas', function (Blueprint $table) {
+            $table->id();
+            $table->string('nombre');
+            $table->string('descripcion')->nullable();            
+            $table->boolean('esta_activo')->default(true);
+            $table->string('logo')->nullable();
+            $table->unsignedBigInteger('created_by')->nullable()->nullOnDelete();
+            $table->unsignedBigInteger('updated_by')->nullable()->nullOnDelete();
+            $table->unsignedBigInteger('deleted_by')->nullable()->nullOnDelete();          
+            $table->timestamps();
+            $table->softDeletes();
+            $table->index(['nombre', 'esta_activo']);
+        });
+        Schema::create('productos', function (Blueprint $table) {
+            $table->id();
+            $table->string('codigo_sku', 50)->unique();
+            $table->string('codigo_barras', 100)->nullable()->unique();
+            $table->string('nombre', 200);
+            $table->string('slug', 200)->unique();
+            $table->text('descripcion_corta')->nullable();
+            $table->longText('descripcion_detallada')->nullable();                
+            $table->foreignId('categoria_id')->constrained('categorias')->onDelete('restrict');
+            $table->foreignId('marca_id')->constrained('marcas')->onDelete('restrict');
+            $table->decimal('porcentaje_igv', 5, 2)->default(18.00);
+            $table->enum('unidad_medida', ['unidad', 'par', 'set', 'caja', 'litro', 'galon'])->default('unidad');
+            $table->unsignedInteger('stock_minimo_alerta')->default(2);
+            $table->boolean('es_vehiculo')->default(false);
+            $table->boolean('maneja_lote')->default(false);
+            $table->string('imagen_principal')->nullable();
+            $table->boolean('esta_activo')->default(true);
+            //Auditores
+            $table->foreignId('created_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('updated_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('deleted_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->timestamps();
+            $table->softDeletes();
+            $table->index(['codigo_sku', 'codigo_barras']);
+        });
+        Schema::create('producto_especificaciones', function (Blueprint $table) {
+            $table->id();
+            $table->foreignId('producto_id')->unique()->constrained('productos')->cascadeOnDelete();
+
+            // ── CATEGORIZACIÓN TÉCNICA GENERAL ─────────────────────────────
+            $table->enum('tipo_vehiculo', ['Pistera', 'Chacra / Todo Terreno', 'Scooter', 'Cruiser', 'Cuatrimoto (ATV)', 'UTV', 'Carguero'])->nullable();
+
+            // ── MOTOR Y RENDIMIENTO (MOTOS Y CUATRIMOTOS) ──────────────────
+            $table->string('cilindraje', 50)->nullable(); // Ej: 292cc
+            $table->enum('ciclo_motor', ['2 Tiempos (2T)', '4 Tiempos (4T)'])->nullable();
+            $table->enum('tipo_motor', ['Monocilíndrico', 'Bicilíndrico', 'Tricilíndrico', 'Tetracilíndrico', 'V-Twin'])->nullable(); 
+            $table->enum('nro_valvulas', ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10'])->nullable();
+            $table->string('potencia_maxima', 100)->nullable(); // Ej: 28 HP @ 8500 RPM
+            $table->string('torque_maximo', 100)->nullable();   // Ej: 25 Nm @ 7000 RPM
+            $table->enum('alimentacion', ['Carburador', 'Inyección Electrónica (EFI)'])->nullable();
+            $table->enum('sistema_refrigeracion', ['Aire', 'Líquida', 'Aceite', 'Aire asistido por ventilador'])->nullable(); // Ventilador es común en cuatrimotos fijas
+            $table->enum('sistema_encendido', ['Eléctrico', 'Patada', 'Ambos'])->nullable();
+
+            // ── TRANSMISIÓN Y TRACCIÓN ─────────────────────────────────────
+            $table->enum('tipo_transmision', ['Mecánica', 'Automática (CVT)', 'Semiautomática'])->nullable();
+            $table->string('transmision_detalle')->nullable(); // Ej: 6 velocidades / Automática con Reversa (R-N-H-L)
+            $table->enum('transmision_final', ['Cadena', 'Cardán (Eje)', 'Correa'])->nullable(); // Cardán es rey en cuatrimotos
+            $table->enum('tipo_traccion', ['2WD (4x2)', '4WD (4x4)', '4WD con Bloqueo de Diferencial'])->nullable(); // Exclusivo de cuatrimotos/UTVs
+            $table->enum('tipo_clutch', ['Húmedo', 'Seco', 'Anti-rebote', 'Automático Centrífugo'])->nullable();
+
+            // ── CHASIS, SUSPENSIÓN Y FRENOS ────────────────────────────────
+            $table->enum('tipo_chasis', ['Tipo viga', 'Tipo tubular', 'Cuna de acero'])->nullable();
+            $table->enum('suspension_delantera', ['Horquilla Telescópica', 'Horquilla Invertida', 'Doble brazo en A (Independiente)'])->nullable(); // Doble brazo en A es para Cuatrimotos
+            $table->enum('suspension_trasera', ['Monoamortiguador', 'Doble Amortiguador', 'Brazo oscilante con doble amortiguador'])->nullable();
+            
+            $table->enum('freno_delantero_tipo', ['Tambor', 'Disco Hidráulico', 'Disco Ventilado', 'Doble Disco Hidráulico'])->nullable(); // Cuatrimotos llevan doble disco adelante
+            $table->enum('freno_trasero_tipo', ['Tambor', 'Disco Hidráulico', 'Disco Ventilado'])->nullable();
+            $table->enum('tecnologia_frenado', ['ABS Dual Channel', 'ABS Single Channel', 'CBS', 'Ninguno'])->nullable(); 
+
+            // ── RUEDAS Y MEDIDAS ───────────────────────────────────────────
+            $table->string('medida_neumatico_delantero')->nullable(); // Ej en Moto: 110/70-17 | Ej en Cuatrimoto: 25x8-12
+            $table->string('medida_neumatico_trasero')->nullable();  // Ej en Moto: 140/75-17 | Ej en Cuatrimoto: 25x10-12
+            $table->string('tipo_rin', 100)->nullable(); // Ej: Aleación, Radios de alambre, Acero estampado, Aluminio
+
+            // ── DIMENSIONES, CAPACIDADES Y CARGA ───────────────────────────
+            $table->decimal('peso_seco_kg', 8, 2)->nullable();
+            $table->string('capacidad_tanque_galones')->nullable();
+            $table->string('capacidad_carga_kg')->nullable(); // Muy buscado en Cuatrimotos y Cargueros
+            $table->string('dimensiones_largo_ancho_alto')->nullable(); // Ej: 2150mm x 1150mm x 1200mm
+            $table->string('distancia_suelo_mm')->nullable(); // Clave para cuatrimotos todo terreno
+            $table->year('anio_fabricacion_modelo')->nullable();
+
+            // ── EQUIPAMIENTO Y ELECTRÓNICA ─────────────────────────────────
+            $table->enum('norma_emisiones', ['Euro 3', 'Euro 4', 'Euro 5', 'EPA'])->nullable();
+            $table->enum('posicion_manejo', ['Agresiva', 'Ergonómica', 'Touring', 'Trabajo / Utilitaria'])->nullable();
+            $table->enum('tipo_iluminacion', ['Halógeno', 'LED', 'Mixto'])->nullable();
+            $table->enum('tipo_tablero', ['Analógico', 'Digital', 'Mixto', 'Pantalla TFT / LCD'])->nullable();
+            $table->text('extras_equipamiento')->nullable()->comment('Ej: Winche eléctrico, Bola de remolque, Defensas, Protectores de puños');
+
+            // ── FICHA PARA REPUESTOS / OTROS ───────────────────────────────
+            $table->string('material_construccion')->nullable();
+            $table->string('nro_parte_fabricante')->nullable()->comment('Código original de fábrica');
+            $table->text('modelos_compatibles')->nullable()->comment('Lista de motos donde encaja');
+            $table->string('origen_pais')->nullable();
+
+            // ── AUDITORÍA Y CONTROL ────────────────────────────────────────
+            $table->foreignId('created_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('updated_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('deleted_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->timestamps();
+            $table->softDeletes();
+        });
+        Schema::create('proveedores', function (Blueprint $table) {
+            $table->id();
+            $table->string('slug')->unique();
+            //Información Legal e Identidad
+            $table->string('ruc', 11)->unique();
+            $table->string('razon_social');
+            $table->string('nombre_comercial')->nullable();
+            
+            // Datos de contacto
+            $table->string('contacto_nombre')->nullable();
+            $table->string('correo')->nullable();
+            $table->string('telefono', 20)->nullable();
+            $table->string('whatsapp', 20)->nullable();
+            $table->string('direccion')->nullable();
+            $table->string('web')->nullable();
+            
+            // Datos fiscales y legales
+            $table->enum('tipo_persona', ['natural', 'juridica'])->default('juridica');
+            $table->string('representante_legal', 200)->nullable();
+            $table->string('codigo_contribuyente', 50)->nullable();
+            
+            // Datos de importación 
+            $table->string('pais_origen', 100)->nullable();
+            $table->string('codigo_aduanero', 50)->nullable();
+            $table->string('numero_partida_arancelaria', 20)->nullable();
+            $table->enum('incoterm', ['FOB', 'CIF', 'EXW', 'FCA', 'CPT'])->nullable();
+            $table->string('puerto_embarque', 100)->nullable();
+            $table->string('puerto_llegada', 100)->nullable();
+            $table->integer('tiempo_entrega_dias')->nullable()->comment('Lead time de importación en días');
+            $table->boolean('es_importador_directo')->default(false);
+            
+            // Moneda y condiciones financieras
+            $table->enum('moneda_contrato', ['PEN', 'USD', 'CNY', 'EUR'])->default('PEN');
+            $table->boolean('ajuste_tipo_cambio')->default(false);
+            $table->tinyInteger('plazo_credito_dias')->default(0);
+            $table->decimal('descuento_volumen_porcentaje', 5, 2)->default(0);
+            $table->enum('condicion_pago', ['contado', 'credito', 'mixto'])->default('contado');
+            
+            // Datos bancarios
+            $table->string('banco', 100)->nullable();
+            $table->string('numero_cuenta', 30)->nullable();
+            $table->enum('tipo_cuenta', ['ahorros', 'corriente'])->nullable();
+            $table->string('cci', 30)->nullable();
+            
+            // Perfil comercial
+            $table->boolean('es_fabricante')->default(false);
+            $table->boolean('es_distribuidor')->default(true);
+            $table->integer('stock_minimo_compra')->nullable()->comment('Pedido mínimo en unidades');
+            
+            // Control de calidad (Corregido a entero)
+            $table->integer('politica_devolucion_dias')->default(7);
+            $table->boolean('certificacion_calidad')->default(false);
+            $table->date('fecha_ultima_auditoria_calidad')->nullable();
+            $table->date('fecha_certificacion_iso')->nullable();
+            
+            // Estado y observaciones
+            $table->boolean('esta_activo')->default(true);  
+            $table->text('observaciones')->nullable();
+            $table->json('marcas_suministradas_ids')->nullable();
+            $table->json('categorias_suministradas_ids')->nullable();
+            $table->json('sucursales_cobertura_ids')->nullable();
+            $table->enum('clasificacion', ['local', 'nacional', 'internacional'])->default('nacional');
+            
+            // Auditorías        
+            $table->foreignId('created_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('updated_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('deleted_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->timestamps();
+            $table->softDeletes();
+
+            // ============ ÍNDICES OPTIMIZADOS ============
+            $table->index('razon_social');
+            $table->index('nombre_comercial');
+            $table->index('correo');
+            
+            // Índices compuestos (Sin duplicados individuales innecesarios)
+            $table->index(['clasificacion', 'esta_activo'], 'idx_prov_cla_act');
+            $table->index(['pais_origen', 'moneda_contrato'], 'idx_prov_pai_mon');
+            $table->index(['es_importador_directo', 'es_fabricante', 'es_distribuidor'], 'idx_prov_perfil');
+        });
+        Schema::create('compras', function (Blueprint $table) {
+            $table->id();
+            $table->string('numero_orden')->unique(); // OC-0001
+            $table->enum('tipo_compra', ['local', 'importacion_directa', 'importacion_consignacion'])->default('local');
+            $table->foreignId('proveedor_id')->constrained('proveedores');
+            $table->foreignId('sucursal_destino_id')->constrained('sucursales');
+            $table->enum('estado', ['pendiente', 'en_recepcion', 'completado', 'cancelado'])->default('pendiente');
+            $table->decimal('total', 12, 2)->default(0);
+            $table->dateTime('fecha_compra');
+            $table->dateTime('fecha_llegada_estimada');
+            $table->dateTime('fecha_llegada_real')->nullable();
+            //Auditores            
+            $table->foreignId('created_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('updated_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('deleted_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->timestamps();
+            $table->softDeletes();
+        });
+        Schema::create('lotes', function (Blueprint $table) {
+            $table->id();
+            $table->foreignId('producto_id')->constrained('productos')->onDelete('cascade');
+            $table->foreignId('compra_id')->nullable()->constrained('compras')->onDelete('restrict');
+            $table->string('numero_lote', 50); 
+            // Los precios viven aquí, protegiendo el historial económico:
+            $table->decimal('precio_compra_unitario', 12, 2)->default(0);
+            $table->decimal('precio_venta_publico', 12, 2)->default(0);
+            $table->decimal('precio_mayorista', 12, 2)->nullable();
+            $table->enum('moneda', ['PEN', 'USD', 'CNY', 'EUR'])->default('PEN');
+            $table->decimal('tipo_cambio', 10, 4)->nullable();
+            // Información del Lote
+            $table->date('fecha_fabricacion')->nullable();
+            $table->date('fecha_vencimiento')->nullable();            
+            // Auditoría
+            $table->foreignId('created_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('updated_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('deleted_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->timestamps();
+            $table->softDeletes();
+
+            // Índice único para evitar duplicar lotes del mismo producto
+            $table->unique(['producto_id', 'numero_lote'], 'idx_producto_lote_unico');
+        });
+        Schema::create('ubicaciones', function (Blueprint $table) {
+            $table->id();
+            $table->foreignId('sucursal_id')->constrained('sucursales')->cascadeOnDelete();
+            //Codigo de barras
+            $table->string('codigo_barras')->unique();
+            $table->string('pasillo',10);
+            $table->string('rack',10);
+            $table->unsignedInteger('nivel')->comment('Nivel 1: Picking/Venta, Nivel 2+: Almacenamiento/Reserva');
+            $table->enum('estado', ['LIBRE', 'OCUPADO', 'RESERVADO', 'BLOQUEADO'])->default('LIBRE');
+            $table->enum('tipo_almacenamiento', ['VIN', 'REPUESTOS', 'MIXTO'])->default('REPUESTOS');
+            $table->integer('capacidad_volumetrica')->nullable();
+            //Auditores            
+            $table->foreignId('created_by')->nullable()->constrained('users')->nullOnDelete(); 
+            $table->foreignId('updated_by')->nullable()->constrained('users')->nullOnDelete(); 
+            $table->foreignId('deleted_by')->nullable()->constrained('users')->nullOnDelete();             
+            $table->timestamps();
+            $table->softDeletes();
+        });
+        Schema::create('unidad_fisicas', function (Blueprint $table) {
+            $table->id();
+            $table->foreignId('producto_id')->constrained('productos')->cascadeOnDelete();
+            $table->foreignId('lote_id')->nullable()->constrained('lotes')->onDelete('set null');
+            $table->foreignId('ubicacion_id')->constrained('ubicaciones')->restrictOnDelete();
+            $table->string('nro_serie_chasis', 50)->unique();
+            $table->string('nro_motor', 50)->unique()->nullable();
+            $table->string('color_nombre')->nullable();
+            $table->year('anio_fabricacion')->nullable();
+            $table->year('ano_modelo')->nullable();
+            $table->enum('estado_stock', ['disponible', 'vendido', 'separado', 'transito'])->default('disponible');
+            
+            // Auditores
+            $table->foreignId('created_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('updated_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('deleted_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->timestamps();
+            $table->softDeletes();
+        });
+        Schema::create('contenedor_lpns', function (Blueprint $table) {
+            $table->id();
+            $table->string('codigo_lpn')->unique();
+            $table->foreignId('sucursal_id')->constrained('sucursales');
+            $table->foreignId('ubicacion_id')->nullable()->constrained('ubicaciones'); // Gestión de "Sin Ubicar"
+            $table->enum('estado', ['VACIO', 'CON_STOCK', 'EN_TRANSITO','DESPACHADO','RECIBIDO'])->default('VACIO');
+            $table->enum('tipo_lpn', ['LPN', 'CTN'])->default('LPN');
+            // Auditoría            
+            $table->foreignId('created_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('updated_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('deleted_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->timestamps();
+            $table->softDeletes();
+        });
+        Schema::create('lpn_contenidos', function (Blueprint $table) {
+            $table->id();
+            $table->foreignId('contenedor_lpn_id')->constrained('contenedor_lpns')->cascadeOnDelete();
+            $table->foreignId('producto_id')->constrained('productos');
+            
+            $table->foreignId('lote_id')->nullable()->constrained('lotes')->nullOnDelete();
+            $table->foreignId('unidad_fisica_id')->nullable()->constrained('unidad_fisicas');
+            $table->integer('cantidad')->default(1);
+            
+            // Auditores            
+            $table->foreignId('created_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('updated_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('deleted_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->timestamps();
+            $table->softDeletes();
+
+            $table->unique(['contenedor_lpn_id', 'lote_id', 'unidad_fisica_id'], 'lpn_unidad_unico');
+        });
+        Schema::create('compra_detalles', function (Blueprint $table) {
+            $table->id();
+            $table->foreignId('compra_id')->constrained('compras')->onDelete('cascade');
+            $table->foreignId('producto_id')->constrained('productos');
+            
+            // REESTRUCTURACIÓN: Nullable obligatorio. El lote se genera/asigna cuando la mercadería ingresa
+            $table->foreignId('lote_id')->nullable()->constrained('lotes')->nullOnDelete();
+            
+            $table->integer('cantidad_pedida');
+            $table->integer('cantidad_recibida')->default(0);
+            $table->decimal('precio_unitario', 12, 2);
+            $table->decimal('subtotal', 12, 2);
+            
+            // Auditores
+            $table->foreignId('created_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('updated_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('deleted_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->timestamps();
+            $table->softDeletes();
+        });
+        Schema::create('producto_stocks', function (Blueprint $table) {
+            $table->id();
+            $table->foreignId('producto_id')->constrained('productos')->cascadeOnDelete();
+            $table->foreignId('sucursal_id')->constrained('sucursales')->cascadeOnDelete();
+            $table->foreignId('lote_id')->nullable()->constrained('lotes')->cascadeOnDelete();
+            $table->integer('stock_actual')->default(0);
+            $table->integer('stock_reservado')->default(0); // Unidades comprometidas en ventas pendientes
+            $table->integer('stock_en_transito')->default(0); // Para guías en ruta entre tiendas
+            $table->foreignId('created_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('updated_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('deleted_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->timestamps();
+            $table->softDeletes();
+
+            $table->unique(['producto_id', 'sucursal_id', 'lote_id'], 'prod_suc_lote_unique');          
+        });
+        Schema::create('clientes', function (Blueprint $table) {
+            $table->id();
+            $table->enum('tipo_documento', ['DNI', 'RUC', 'CE', 'PASAPORTE'])->default('DNI');
+            $table->string('numero_documento', 15)->unique();
+            $table->string('nombre_razon_social', 200); // Nombres si es persona, Razón Social si es empresa
+            $table->string('apellido_paterno', 100)->nullable(); // Solo para personas
+            $table->string('apellido_materno', 100)->nullable(); // Solo para personas
+            
+            // CORRECCIÓN: Evita que se vuelva NULL si los apellidos están vacíos
+            $table->string('nombre_completo')->virtualAs("
+                IF(tipo_documento = 'RUC', 
+                    nombre_razon_social, 
+                    CONCAT_WS(' ', nombre_razon_social, apellido_paterno, apellido_materno)
+                )
+            ");
+
+            $table->string('correo')->nullable();
+            $table->string('telefono', 20)->nullable();
+            $table->string('direccion')->nullable();
+            $table->string('ciudad')->nullable();            
+            $table->boolean('esta_activo')->default(true);
+            
+            // Auditores
+            $table->foreignId('created_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('updated_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('deleted_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->timestamps();
+            $table->softDeletes();
+            
+            // OPTIMIZACIÓN: Índices separados
+            $table->index('numero_documento');
+            $table->index('nombre_razon_social');
+        });
+        Schema::create('ventas', function (Blueprint $table) {
+            $table->id();
+            $table->foreignId('sucursal_id')->constrained('sucursales');
+            $table->foreignId('cliente_id')->constrained('clientes');
+            $table->foreignId('vendedor_id')->constrained('users');
+            
+            $table->enum('tipo_comprobante', ['BOLETA', 'FACTURA', 'NOTA_VENTA'])->default('BOLETA');
+            $table->string('serie_comprobante', 10);
+            $table->string('numero_comprobante', 20);
+            $table->dateTime('fecha_emision');
+            
+            // CAMPOS PARA CONCESIONARIA 
+            $table->enum('tipo_venta', ['contado', 'credito', 'leasing'])->default('contado');
+            $table->decimal('comision_vendedor', 12, 2)->default(0)->comment('Comisión para el vendedor');
+            
+            // Campos para crédito / leasing
+            $table->integer('cuotas')->nullable()->comment('Número de cuotas (solo crédito/leasing)');
+            $table->decimal('tasa_interes_mensual', 5, 2)->nullable()->comment('Tasa interés mensual %');
+            $table->decimal('monto_cuota', 12, 2)->nullable()->comment('Monto por cuota');
+            $table->date('fecha_primer_pago')->nullable();
+            
+            // Campos financieros
+            $table->decimal('porcentaje_igv', 5, 2)->default(18.00);
+            $table->decimal('subtotal', 12, 2);
+            $table->decimal('igv_total', 12, 2);
+            $table->decimal('total', 12, 2);
+            
+            $table->enum('estado', ['PAGADO', 'PENDIENTE', 'ANULADO'])->default('PAGADO');
+            $table->enum('metodo_pago', ['EFECTIVO', 'TARJETA', 'TRANSFERENCIA', 'CREDITO'])->default('EFECTIVO');
+            
+            // SUNAT 
+            $table->enum('estado_sunat', ['PENDIENTE', 'ACEPTADO', 'RECHAZADO', 'REGULARIZADO'])->default('PENDIENTE');
+            $table->string('sunat_ticket_cdr')->nullable()->comment('Código o ticket de respuesta SUNAT/OSE');
+            $table->text('sunat_descripcion_error')->nullable();
+            
+            // AUDITORÍA 
+            $table->foreignId('created_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('updated_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('deleted_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->timestamps();
+            $table->softDeletes();
+
+            // RESTRICCIONES 
+            $table->unique(['tipo_comprobante', 'serie_comprobante', 'numero_comprobante'], 'venta_voucher_unique');
+            
+            // ÍNDICES 
+            $table->index(['tipo_venta', 'estado']);
+            $table->index('fecha_emision');
+        });
+        Schema::create('venta_detalles', function (Blueprint $table) {
+            $table->id();
+            $table->foreignId('venta_id')->constrained('ventas')->cascadeOnDelete();
+            $table->foreignId('producto_id')->constrained('productos');   
+            $table->foreignId('lote_id')->nullable()->constrained('lotes');         
+            $table->foreignId('unidad_fisica_id')->nullable()->constrained('unidad_fisicas');   
+            $table->foreignId('contenedor_lpn_id')->nullable()->constrained('contenedor_lpns');      
+            $table->integer('cantidad');
+            $table->decimal('precio_unitario', 12, 2);
+            $table->decimal('subtotal', 12, 2);
+            $table->decimal('descuento', 12, 2)->default(0);
+            
+            
+            // ── NUEVOS CAMPOS PARA CONTROL DE MARGEN ────────────────────────
+            $table->decimal('costo_unitario', 12, 2)->nullable()->comment('Costo del producto al momento de venta');
+            $table->decimal('comision_detalle', 12, 2)->default(0)->comment('Comisión específica para este detalle');
+            $table->decimal('margen_ganancia', 12, 2)->nullable()->comment('Margen = precio_venta - costo');
+            
+            // ── AUDITORÍA ──────────────────────────────────────────────────
+            $table->foreignId('created_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('updated_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('deleted_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->timestamps();
+            $table->softDeletes();
+            
+            // ── ÍNDICES ────────────────────────────────────────────────────
+            $table->index(['venta_id', 'producto_id']);
+        });
+        Schema::create('kardex', function (Blueprint $table) {
+            $table->id();
+            $table->foreignId('producto_id')->constrained('productos');
+            $table->foreignId('sucursal_id')->constrained('sucursales');
+            $table->foreignId('lote_id')->nullable()->constrained('lotes')->nullOnDelete();
+            $table->foreignId('unidad_fisica_id')->nullable()->constrained('unidad_fisicas')->nullOnDelete();
+            // ECONOMICA
+            $table->decimal('costo_unitario', 12, 2)->default(0)->comment('Costo de valoración en almacén');
+            $table->decimal('precio_operacion', 12, 2)->default(0)->comment('Precio comercial de la transacción');
+            $table->decimal('valor_total_movimiento', 12, 2)->default(0)->comment('Cantidad * Costo Unitario');
+            $table->enum('tipo_movimiento', [
+                'ENTRADA_COMPRA', 
+                'SALIDA_VENTA', 
+                'TRANSFERENCIA_ENTRADA', 
+                'TRANSFERENCIA_SALIDA', 
+                'AJUSTE_INVENTARIO',
+                'DEVOLUCON_CLIENTE',
+                'DEVOLUCION_PROVEEDOR'
+            ]);
+            $table->decimal('cantidad', 12, 4);
+            $table->decimal('stock_anterior', 12, 4);
+            $table->decimal('stock_nuevo', 12, 4);
+            $table->dateTime('fecha_movimiento')->useCurrent();
+            $table->nullableMorphs('referencia'); 
+            //Auditores
+            $table->foreignId('created_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('updated_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('deleted_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->timestamps();
+            $table->softDeletes();
+
+            $table->index(['producto_id', 'sucursal_id', 'tipo_movimiento']);
+        });
+        Schema::create('transferencias', function (Blueprint $table) {
+            $table->id();
+            $table->string('codigo_transferencia')->unique();
+            $table->foreignId('sucursal_origen_id')->constrained('sucursales');
+            $table->foreignId('sucursal_destino_id')->constrained('sucursales');
+            $table->enum('estado', ['pendiente', 'en_picking', 'en_ruta', 'recibido', 'cancelado'])->default('pendiente');
+            $table->dateTime('fecha_envio')->nullable();
+            $table->dateTime('fecha_recepcion')->nullable();
+            $table->enum('motivo', ['reposicion','venta','traslado','devolucion','otro'])->default('reposicion');
+            $table->string('observaciones')->nullable();
+            //Auditores            
+            $table->foreignId('created_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('updated_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('deleted_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->timestamps();
+            $table->softDeletes();
+            //indices
+            $table->index(['codigo_transferencia', 'estado']);
+        });
+        Schema::create('transferencia_detalles', function (Blueprint $table) {
+            $table->id();
+            $table->foreignId('transferencia_id')->constrained('transferencias')->cascadeOnDelete();
+            $table->foreignId('contenedor_lpn_id')->nullable()->constrained('contenedor_lpns');
+            $table->foreignId('producto_id')->constrained('productos');
+
+            $table->foreignId('lote_id')->nullable()->constrained('lotes')->nullOnDelete();
+            $table->foreignId('unidad_fisica_id')->nullable()->constrained('unidad_fisicas');
+            $table->integer('cantidad')->default(1);
+            
+            //auditorias
+            $table->foreignId('created_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('updated_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('deleted_by')->nullable()->constrained('users')->nullOnDelete();     
+            $table->timestamps();
+            $table->softDeletes();
+        });
+        Schema::create('ajuste_inventarios', function (Blueprint $table) {
+            $table->id();
+            $table->string('codigo_ajuste')->unique(); // AJ-0001
+            $table->foreignId('sucursal_id')->constrained('sucursales');
+            $table->foreignId('producto_id')->constrained('productos');
+            
+            // Si el ajuste es sobre una moto específica
+            $table->foreignId('lote_id')->nullable()->constrained('lotes')->nullOnDelete();
+            $table->foreignId('unidad_fisica_id')->nullable()->constrained('unidad_fisicas');
+
+            $table->integer('cantidad_sistema'); // Lo que decía el software
+            $table->integer('cantidad_fisica');  // Lo que contaste tú
+            $table->integer('cantidad_ajuste');  // La diferencia (ej: -2 o +1)
+            
+            $table->enum('tipo_ajuste', ['INCREMENTO', 'DECREMENTO']);
+            $table->enum('motivo', ['MERMA', 'ROBO', 'ERROR_CONTEO', 'DETERIORO', 'OTRO']);
+            
+            $table->text('observaciones')->nullable();
+            $table->dateTime('fecha_ajuste');
+
+            // Auditoría
+            $table->foreignId('created_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('updated_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('deleted_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->timestamps();
+            $table->softDeletes();
+
+            $table->index(['codigo_ajuste', 'tipo_ajuste']);
+        });
+        Schema::create('guias_remision', function (Blueprint $table) {
+            $table->id();
+            $table->foreignId('transferencia_id')->nullable()->constrained('transferencias')->onDelete('cascade');
+            $table->foreignId('venta_id')->nullable()->constrained('ventas')->onDelete('cascade'); 
+            $table->foreignId('sucursal_origen_id')->constrained('sucursales');
+            $table->foreignId('sucursal_destino_id')->nullable()->constrained('sucursales'); 
+            $table->string('serie', 4);       
+            $table->string('numero', 8);     
+            $table->date('fecha_emision');
+            $table->date('fecha_inicio_traslado');
+            $table->string('ubigeo_partida', 6)->default('200101'); 
+            $table->string('direccion_partida');
+            $table->string('ubigeo_llegada', 6);
+            $table->string('direccion_llegada');
+            $table->enum('motivo_traslado', ['01', '02', '04', '08', '09', '14'])->default('04')->comment('01: Venta, 02: Compra, 04: Traslado entre establecimientos');
+            $table->enum('modalidad_transporte', ['01', '02'])->default('02')->comment('01: Público, 02: Privado');
+
+            // Datos del Transportista (Público o Privado)
+            $table->string('transportista_ruc', 11)->nullable();
+            $table->string('transportista_razon_social')->nullable();
+            $table->string('conductor_dni', 8)->nullable();
+            $table->string('conductor_nombre')->nullable();
+            $table->string('conductor_licencia')->nullable();
+            $table->string('vehiculo_placa', 10)->nullable();
+            
+            $table->enum('estado_sunat', ['PENDIENTE', 'ACEPTADO', 'RECHAZADO'])->default('PENDIENTE');
+            $table->string('descripcion_sustento')->nullable(); 
+            
+            $table->foreignId('created_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('updated_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->foreignId('deleted_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->timestamps();
+            $table->softDeletes();
+            
+            $table->unique(['serie', 'numero'], 'guia_remision_unique');
+        });
+         Schema::table('sucursales', function (Blueprint $table) {
+            $table->foreign('created_by')->after('esta_activo')->references('id')->on('users')->nullOnDelete();
+            $table->foreign('updated_by')->after('created_by')->references('id')->on('users')->nullOnDelete();
+            $table->foreign('deleted_by')->after('updated_by')->references('id')->on('users')->nullOnDelete();
+        });
